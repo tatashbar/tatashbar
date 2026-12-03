@@ -1,15 +1,3 @@
-# Tohid Atashbar
-
-Economist. I work on open problems in economic theory, econometrics and macroeconomics, and I build tools for economic modeling.
-
-ORCID: [0009-0006-9907-2777](https://orcid.org/0009-0006-9907-2777)
-
-## How this work is done
-
-The papers below are my research, carried out under my direction with extensive use of the AI system Claude (Anthropic) and my own tool, [Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio). Where a result rests on computation, it was reproduced by separately written programs, and each result was read a second time, separately, before it was kept. These checks used the same AI system and may share blind spots.
-
-**None of these papers has been peer reviewed yet.** Each repository has the paper, the programs and certificates behind it, and a plain list of what was and was not checked. Corrections are welcome.
-
 ## Matching markets
 
 - **[Pittel's second-moment conjecture for nearly balanced stable matching markets is false](https://github.com/tatashbar/stable-matching-second-moment)**
