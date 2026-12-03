@@ -1,4 +1,4 @@
-# Papers
+# Repositories
 
 ## Matching markets
 
@@ -34,23 +34,23 @@
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
 
-- **[Paper 1: When the policy instrument is also a signal](https://github.com/tatashbar/lucas-critique-paper-1-policy-as-signal)**
+- **[1. When the policy instrument is also a signal](https://github.com/tatashbar/lucas-critique-paper-1-policy-as-signal)**
   Identification of rule changes when policy also conveys information.
   DOI: [10.5281/zenodo.24672023](https://doi.org/10.5281/zenodo.24672023)
 
-- **[Paper 2: What a rule change requires at second order](https://github.com/tatashbar/lucas-critique-paper-2-second-order)**
+- **[2. What a rule change requires at second order](https://github.com/tatashbar/lucas-critique-paper-2-second-order)**
   Nonlinear economies: what policy-shock experiments identify at second order.
   DOI: [10.5281/zenodo.24672186](https://doi.org/10.5281/zenodo.24672186)
 
-- **[Paper 3: Bounds on the speed and cost of acquiring credibility](https://github.com/tatashbar/lucas-critique-paper-3-credibility)**
+- **[3. Bounds on the speed and cost of acquiring credibility](https://github.com/tatashbar/lucas-critique-paper-3-credibility)**
   How fast a new policy rule is believed, and what slow learning costs.
   DOI: [10.5281/zenodo.24672313](https://doi.org/10.5281/zenodo.24672313)
 
-- **[Paper 4: Missing policy shocks, and what structure can and cannot buy](https://github.com/tatashbar/lucas-critique-paper-4-missing-shocks)**
+- **[4. Missing policy shocks, and what structure can and cannot buy](https://github.com/tatashbar/lucas-critique-paper-4-missing-shocks)**
   What a few policy shocks determine about a rule counterfactual outside their span.
   DOI: [10.5281/zenodo.24684401](https://doi.org/10.5281/zenodo.24684401)
 
-- **[Paper 5: Weak Identification and the Limits of a Standard Test: The Subset Anderson-Rubin Test under a General Covariance](https://github.com/tatashbar/lucas-critique-paper-5-weak-identification)**
+- **[5. Weak Identification and the Limits of a Standard Test: The Subset Anderson-Rubin Test under a General Covariance](https://github.com/tatashbar/lucas-critique-paper-5-weak-identification)**
   The subset Anderson-Rubin test when identification is weak and the covariance is general.
   DOI: [10.5281/zenodo.24702961](https://doi.org/10.5281/zenodo.24702961)
 
@@ -69,4 +69,4 @@
 
 Stable matching with two and three sides, multi-item auctions, fair division of indivisible goods, heterogeneous-agent macroeconomics, and the identification of policy counterfactuals.
 
-*The views in these papers are mine.*
+*The views here are mine.*
