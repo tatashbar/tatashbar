@@ -50,7 +50,7 @@
   What a few policy shocks determine about a rule counterfactual outside their span.
   DOI: [10.5281/zenodo.24684401](https://doi.org/10.5281/zenodo.24684401)
 
-- **[5. Weak Identification and the Limits of a Standard Test: The Subset Anderson-Rubin Test under a General Covariance](https://github.com/tatashbar/lucas-critique-paper-5-weak-identification)**
+- **[5. Weak Identification and the Limits of a Standard Test](https://github.com/tatashbar/lucas-critique-paper-5-weak-identification)**
   The subset Anderson-Rubin test when identification is weak and the covariance is general.
   DOI: [10.5281/zenodo.24702961](https://doi.org/10.5281/zenodo.24702961)
 
