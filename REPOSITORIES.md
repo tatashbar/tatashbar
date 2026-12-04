@@ -54,6 +54,10 @@
   The subset Anderson-Rubin test when identification is weak and the covariance is general.
   DOI: [10.5281/zenodo.24702961](https://doi.org/10.5281/zenodo.24702961)
 
+- **[6. The largest reform step that can be evaluated in advance](https://github.com/tatashbar/lucas-critique-paper-6-largest-reform-step)**
+  How large a change of the policy rule can be evaluated before it is tried, when the economy reacts to the rule.
+  DOI: [10.5281/zenodo.24848460](https://doi.org/10.5281/zenodo.24848460)
+
 ### Heterogeneous agents
 
 - **[Wealth dispersion and aggregate saving in two- and three-period Krusell-Smith economies: certified examples](https://github.com/tatashbar/krusell-smith-finite-horizon-certified-examples)**
