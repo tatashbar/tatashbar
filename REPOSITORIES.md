@@ -70,6 +70,10 @@
   A certified companion to the two-period laboratory of Krusell and Smith (2006), with aggregate and unemployment risk in the last period and with a third period. Rigorous bounds on how much the wealth distribution matters beyond its mean in these small economies. The qualitative point is not new.
   DOI: [10.5281/zenodo.24792950](https://doi.org/10.5281/zenodo.24792950)
 
+- **[Too hawkish to exist: an upper bound on the Taylor coefficient in HANK models](https://github.com/tatashbar/taylor-coefficient-upper-bound-hank)**
+  In heterogeneous-agent New Keynesian models the Taylor principle is a lower bound on the inflation coefficient of the policy rule. An upper bound can also exist: very aggressive rules behave like strict inflation targeting, and a sign test at the two-period frequency shows when no bounded equilibrium exists above a finite coefficient. A standard one-asset model has such a bound; equity revaluation removes it in a two-asset model.
+  DOI: [10.5281/zenodo.24870325](https://doi.org/10.5281/zenodo.24870325)
+
 ## Tools
 
 - **[Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio)**
