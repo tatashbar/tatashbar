@@ -24,6 +24,12 @@
   Exact certificates for four agents with up to 15 goods, five agents with up to 12 goods and six agents with up to 10 goods, checked by two programs that share no code.
   DOI: [10.5281/zenodo.24639718](https://doi.org/10.5281/zenodo.24639718)
 
+## Contract design and holdout
+
+- **[The Invisible Hand's Coordination Trap: Competition, Holdout, and the Economics of Initial Contract Design](https://github.com/tatashbar/invisible-hands-coordination-trap)**
+  How much supplier competition is needed before the replacement of old production, which needs the release of many incumbents, can finance itself. The exact limiting adoption frontier, and how a few release clauses in the original contracts restore adoption. The square-root financing scale itself is known.
+  DOI: [10.5281/zenodo.24856107](https://doi.org/10.5281/zenodo.24856107)
+
 ## Computing equilibria
 
 - **[A doubling construction that makes the Lemke–Howson algorithm exponential from every starting label on zero-sum games](https://github.com/tatashbar/lemke-howson-zero-sum-doubling)**
