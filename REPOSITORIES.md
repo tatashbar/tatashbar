@@ -74,6 +74,12 @@
   In heterogeneous-agent New Keynesian models the Taylor principle is a lower bound on the inflation coefficient of the policy rule. An upper bound can also exist: very aggressive rules behave like strict inflation targeting, and a sign test at the two-period frequency shows when no bounded equilibrium exists above a finite coefficient. A standard one-asset model has such a bound; equity revaluation removes it in a two-asset model.
   DOI: [10.5281/zenodo.24870325](https://doi.org/10.5281/zenodo.24870325)
 
+### Sovereign debt
+
+- **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
+  Creditors who discount the future at different rates share a dated fiscal budget. A voluntary restructuring can be impossible even when each claim, valued alone, fits inside the budget: joint acceptance depends on the timing of the budget, not only on its present values. Exact conditions for two creditor classes, financing ceilings when creditors must accept again after each shock, and a model in which lower borrowing can maximize welfare. Theoretical; all examples are constructed.
+  DOI: [10.5281/zenodo.24879988](https://doi.org/10.5281/zenodo.24879988)
+
 ## Tools
 
 - **[Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio)**
