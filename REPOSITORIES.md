@@ -31,7 +31,7 @@
 ## Contract design and holdout
 
 - **[The Invisible Hand's Coordination Trap: Competition, Holdout, and the Economics of Initial Contract Design](https://github.com/tatashbar/invisible-hands-coordination-trap)**
-  How much supplier competition is needed before the replacement of old production, which needs the release of many incumbents, can finance itself. The exact limiting adoption frontier, and how a few release clauses in the original contracts restore adoption. The square-root financing scale itself is known.
+  How much supplier competition is needed before the replacement of old production, which needs the release of many incumbents, can finance itself. The exact limiting adoption frontier, and how a few release clauses in the original contracts restore adoption. Version 1.1 adds a financing section: why the replacement project cannot simply borrow, and how much pledgeable income removes the trap. The square-root financing scale itself is known.
   DOI: [10.5281/zenodo.24856107](https://doi.org/10.5281/zenodo.24856107)
 
 ## Computing equilibria
