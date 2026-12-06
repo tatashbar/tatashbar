@@ -24,6 +24,10 @@
   Exact certificates for four agents with up to 15 goods, five agents with up to 12 goods and six agents with up to 10 goods, checked by two programs that share no code.
   DOI: [10.5281/zenodo.24639718](https://doi.org/10.5281/zenodo.24639718)
 
+- **[Competitive equilibrium with unequal budgets for two agents with additive values: proved cases, counterexamples and an overlap conjecture](https://github.com/tatashbar/competitive-equilibrium-two-agents-unequal-budgets)**
+  Two agents divide indivisible goods with unequal budgets. The existence question is reduced to an overlap conjecture on neighbouring Pareto optimal splits, which is proved in several cases. With at most five goods an equilibrium exists at every budget ratio other than one (computer-assisted, exact certificates). Six natural shortcuts are shown to fail.
+  DOI: [10.5281/zenodo.24884592](https://doi.org/10.5281/zenodo.24884592)
+
 ## Contract design and holdout
 
 - **[The Invisible Hand's Coordination Trap: Competition, Holdout, and the Economics of Initial Contract Design](https://github.com/tatashbar/invisible-hands-coordination-trap)**
