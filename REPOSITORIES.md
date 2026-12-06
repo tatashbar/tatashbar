@@ -1,5 +1,12 @@
 # Repositories
 
+## Tools
+
+- **[Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio)**
+  Specialist agents and skills for gap, DSGE, CGE, trade, climate and other econometric models, which can also be combined as building blocks.
+
+The repositories below are my experiments with the Studio: I choose the topic, guide the work step by step, and review each result.
+
 ## Matching markets
 
 - **[Pittel's second-moment conjecture for nearly balanced stable matching markets is false](https://github.com/tatashbar/stable-matching-second-moment)**
@@ -83,11 +90,6 @@
 - **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
   Creditors who discount the future at different rates share a dated fiscal budget. A voluntary restructuring can be impossible even when each claim, valued alone, fits inside the budget: joint acceptance depends on the timing of the budget, not only on its present values. Exact conditions for two creditor classes, financing ceilings when creditors must accept again after each shock, and a model in which lower borrowing can maximize welfare. Theoretical; all examples are constructed.
   DOI: [10.5281/zenodo.24879988](https://doi.org/10.5281/zenodo.24879988)
-
-## Tools
-
-- **[Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio)**
-  Specialist agents and skills for gap, DSGE, CGE, trade, climate and other econometric models, which can also be combined as building blocks.
 
 ## Current interests
 
