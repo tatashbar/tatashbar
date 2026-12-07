@@ -97,6 +97,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 - **[Ordinary debt offers little insurance against persistent fiscal news: estimated spending responses and an exception for reversals](https://github.com/tatashbar/debt-maturity-fiscal-news-insurance)**
   How much of the insurance of state-indexed debt can a government get from a positive book of ordinary bonds of different maturities? A closed formula gives the loss of the best book for small fiscal news. On the estimated response of United States government purchases to military news, maturities up to 30 years recover 8.58 percent of the loss under bills; a one-year pulse gives 48 percent and permanent news 1 percent. An anticipated spending reversal above a threshold can be hedged exactly with two positive maturities, and with protected payments and bounded public assets no maturity ceiling removes the loss.
+  DOI: [10.5281/zenodo.24916923](https://doi.org/10.5281/zenodo.24916923)
 
 ## Current interests
 
