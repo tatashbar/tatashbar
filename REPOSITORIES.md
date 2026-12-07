@@ -93,6 +93,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 - **[When the GDP denominator changes sovereign financing: a causal solvability result in a two-household economy](https://github.com/tatashbar/gdp-denominator-sovereign-financing)**
   A financing rule can fix the amount raised at auction as a share of current output or of last quarter's nominal GDP. In a two-household economy with hand-to-mouth workers and an active interest-rate rule, the first has no bounded equilibrium where the second has a unique one. The weights on the GDP vintages matter, not their average age, and the test differs from active versus passive fiscal policy. With sticky prices the contrast depends on the share of hand-to-mouth households. In a published two-asset model the change of rule alters the responses but not finite-horizon solvability. Theoretical; all examples are constructed.
+  DOI: [10.5281/zenodo.24915174](https://doi.org/10.5281/zenodo.24915174)
 
 ## Current interests
 
