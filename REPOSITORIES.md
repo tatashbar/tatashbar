@@ -19,7 +19,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 - **[An instance of size 7 with no weakly stable matching for three-sided matching with cyclic preferences](https://github.com/tatashbar/cyclic-three-sided-small-instances)**
   Men rank women, women rank dogs, dogs rank men. The note gives an instance with seven agents on each side in which every one of the 25,401,600 matchings has a blocking triple. The smallest size without a weakly stable matching is therefore 6 or 7.
-  DOI: [10.5281/zenodo.24654696](https://doi.org/10.5281/zenodo.24654696)
+  DOI: [10.5281/zenodo.24654696](https://doi.org/10.5281/zenodo.24654696) · arXiv: [2612.06382](https://arxiv.org/abs/2612.06382)
 
 ## Auctions and fair division
 
