@@ -109,6 +109,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   The nonlinear Calvo pricing block under an interest-rate peg, started from an arbitrary price level and an arbitrary price dispersion. A change of variables gives a range of reset prices that the model maps into itself when the Frisch elasticity is at least one; existence of a price path, convergence to the steady state and the limit of deep deflations follow. After a large deflation the computed price path is not unique: the paths share the first-period price level and differ in the date at which the price level falls back. The entry above uses these results.
   DOI: [10.5281/zenodo.24960276](https://doi.org/10.5281/zenodo.24960276)
 
+### Monetary policy, learning and growth
+
+- **[Stagnation Traps under Adaptive Learning: When a Held Rate Hike Costs Growth for Good](https://github.com/tatashbar/stagnation-traps-adaptive-learning)**
+  Can a temporary monetary tightening lower growth for good? In the Keynesian growth model of Benigno and Fornaro, agents who learn from experience do not stay in the baseline stagnation trap: it is a tipping point between recovery and a collapse of expectations. A trap at the zero lower bound that can be learned needs an elasticity of intertemporal substitution above one and nominal wages that can fall faster than the gap between the real rate and growth; it then costs growth more than employment, and rate cuts do not dislodge expectations that have settled in it. A central bank that holds the rate above neutral, instead of following its rule, makes full employment unstable for as long as it holds. In the computed examples a hold of a few tenths of a point for 12 to 16 periods sends the economy to such a trap; these examples need a neutral nominal rate of 6 to 8 percent.
+  DOI: [10.5281/zenodo.24964315](https://doi.org/10.5281/zenodo.24964315)
+
 ## Current interests
 
 Stable matching with two and three sides, multi-item auctions, fair division of indivisible goods, heterogeneous-agent macroeconomics, and the identification of policy counterfactuals.
