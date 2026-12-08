@@ -5,7 +5,7 @@
 - **[Economic Modeling Studio](https://github.com/tatashbar/Economic-Modeling-Studio)**
   Specialist agents and skills for gap, DSGE, CGE, trade, climate and other econometric models, which can also be combined as building blocks.
 
-The repositories below are my experiments with the Studio: I choose the topic, guide the work step by step, and review each result.
+The repositories below are my experiments with the Studio: I choose the topic, guide the work step by step, and review each result. The results are not yet peer reviewed.
 
 ## Matching markets
 
