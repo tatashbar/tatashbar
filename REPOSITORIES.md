@@ -99,6 +99,16 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much of the insurance of state-indexed debt can a government get from a positive book of ordinary bonds of different maturities? A closed formula gives the loss of the best book for small fiscal news. On the estimated response of United States government purchases to military news, maturities up to 30 years recover 8.58 percent of the loss under bills; a one-year pulse gives 48 percent and permanent news 1 percent. An anticipated spending reversal above a threshold can be hedged exactly with two positive maturities, and with protected payments and bounded public assets no maturity ceiling removes the loss.
   DOI: [10.5281/zenodo.24916923](https://doi.org/10.5281/zenodo.24916923)
 
+### Fiscal theory of the price level
+
+- **[Selecting the Fiscal Theory in a Sticky-Price Game: Re-Anchoring, Off-Path Booms and the Price of Nominal Debt](https://github.com/tatashbar/fiscal-theory-sticky-price-game)**
+  Can a government that is a player, with capped taxes and no default, make the fiscal-theory price level the unique outcome of a game with sticky prices? In the nonlinear Calvo model under an interest-rate peg, a strategy that stops taxing after a departure and re-anchors the nominal path after a deep deflation does so exactly when the discount factor times the fastest pace of Calvo inflation is at least one; below that, no strategy that holds the peg does. After a deflation to a fraction d of the target path, every strategy needs a range of marginal utility of order d^(-(1+a)); a zero-rate episode comes within 0.8 percent of that bound in the computations, and with long debt a sustained rate hike followed by such an episode is the cheapest continuation found.
+  DOI: [10.5281/zenodo.24960508](https://doi.org/10.5281/zenodo.24960508)
+
+- **[An Invariant Price Range for the Nonlinear Calvo Model](https://github.com/tatashbar/nonlinear-calvo-invariant-price-range)**
+  The nonlinear Calvo pricing block under an interest-rate peg, started from an arbitrary price level and an arbitrary price dispersion. A change of variables gives a range of reset prices that the model maps into itself when the Frisch elasticity is at least one; existence of a price path, convergence to the steady state and the limit of deep deflations follow. The entry above uses these results.
+  DOI: [10.5281/zenodo.24960276](https://doi.org/10.5281/zenodo.24960276)
+
 ## Current interests
 
 Stable matching with two and three sides, multi-item auctions, fair division of indivisible goods, heterogeneous-agent macroeconomics, and the identification of policy counterfactuals.
