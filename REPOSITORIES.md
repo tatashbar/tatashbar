@@ -115,6 +115,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can a temporary monetary tightening lower growth for good? In the Keynesian growth model of Benigno and Fornaro, households and firms that learn from experience do not stay in the baseline stagnation trap: it is a tipping point between recovery and a collapse of expectations. A trap at the zero lower bound that can be learned needs an elasticity of intertemporal substitution above one and nominal wages that can fall faster than the gap between the real rate and growth; it then costs growth more than employment, and rate cuts do not dislodge expectations that have settled in it. A central bank that holds the rate above neutral, instead of following its rule, makes full employment unstable for as long as it holds. In the computed examples a hike of a few tenths of a point held for 12 to 16 periods sends the economy to such a trap; these examples need a neutral nominal rate of 6 to 8 percent.
   DOI: [10.5281/zenodo.24964315](https://doi.org/10.5281/zenodo.24964315)
 
+### Monetary policy and behavioral expectations
+
+- **[When Does a Rate Hike Backfire? Behavioral Expectation Operators, Interest-Rate Pegs and the Sign of the Inflation Response](https://github.com/tatashbar/neo-fisherian-sign-behavioral-expectations)**
+  Does a credible rise in a pegged interest rate raise or lower inflation on impact? Under rational expectations the answer depends on which equilibrium is selected. Here households and firms forecast with a linear behavioral operator that makes the peg equilibrium unique, so the sign is a property of the operator. Time-invariant operators that preserve constants and make the peg determinate give a rise of inflation on impact for every autoregressive rise in the peg, though not for every nonincreasing path of the rate. In the wider class the sign is decided by attention at the announcement date, and for a persistent rise the response on impact can approximate any continuous function of persistence up to a scale factor. For sticky information over a hybrid forecast the response has a closed form, and at a standard calibration it changes sign at most once in persistence, from contractionary to expansionary; this proof is computer-assisted.
+  DOI: [10.5281/zenodo.24980640](https://doi.org/10.5281/zenodo.24980640)
+
 ## Current interests
 
 Stable matching with two and three sides, multi-item auctions, fair division of indivisible goods, heterogeneous-agent macroeconomics, and the identification of policy counterfactuals.
