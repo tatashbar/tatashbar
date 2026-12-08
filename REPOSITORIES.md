@@ -106,7 +106,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   DOI: [10.5281/zenodo.24960508](https://doi.org/10.5281/zenodo.24960508)
 
 - **[An Invariant Price Range for the Nonlinear Calvo Model](https://github.com/tatashbar/nonlinear-calvo-invariant-price-range)**
-  The nonlinear Calvo pricing block under an interest-rate peg, started from an arbitrary price level and an arbitrary price dispersion. A change of variables gives a range of reset prices that the model maps into itself when the Frisch elasticity is at least one; existence of a price path, convergence to the steady state and the limit of deep deflations follow. The entry above uses these results.
+  The nonlinear Calvo pricing block under an interest-rate peg, started from an arbitrary price level and an arbitrary price dispersion. A change of variables gives a range of reset prices that the model maps into itself when the Frisch elasticity is at least one; existence of a price path, convergence to the steady state and the limit of deep deflations follow. After a large deflation the computed price path is not unique: the paths share the first-period price level and differ in the date at which the price level falls back. The entry above uses these results.
   DOI: [10.5281/zenodo.24960276](https://doi.org/10.5281/zenodo.24960276)
 
 ## Current interests
