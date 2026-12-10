@@ -47,6 +47,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Zero-sum games can be solved in polynomial time by linear programming. The note builds zero-sum games on which the Lemke–Howson pivoting method needs exponentially many steps from every starting label of either player, whatever rule breaks ties.
   DOI: [10.5281/zenodo.24636373](https://doi.org/10.5281/zenodo.24636373)
 
+## Quitting games
+
+- **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
+  When can one prove, from the payoff table alone, that a quitting game has no exact Nash equilibrium? For three players with a cyclic payoff structure, finitely many inequalities on the table imply that an exact equilibrium in independent strategies exists if and only if no player prefers quitting alone to perpetual continuation; the proof covers all strategies, not only stationary or periodic ones. The inequalities hold, in exact rational arithmetic, on the ball of radius 9/100 in all 24 payoff entries centred at a benchmark from a family of Solan (2001), and on every member of that family with parameter in (0,1); a second test built on a tournament among the players gives sets of tables without exact equilibrium for every number of players from three upward. A separate result gives the exact regret of a given periodic profile against arbitrary deviations by a recursion whose number of arithmetic operations is linear in the period. The tests are sufficient only, the radii are not sharp, correlated strategies and public signals are not covered, and nothing is claimed about approximate equilibria.
+  DOI: [10.5281/zenodo.25037246](https://doi.org/10.5281/zenodo.25037246)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
