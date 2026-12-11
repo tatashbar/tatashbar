@@ -69,6 +69,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How many bits must a designer send on average to coordinate players in the least equilibrium? Outcomes reachable at a bounded average cost are exactly those with a countable activation order, which may have no first step, and in generic games one budget suffices for every outcome. In a hierarchy game the least cost for payoff error eps grows like an iterated logarithm of 1/eps, but like log(1/eps) for one fixed optimal outcome; Renyi rates are exact. Limits: binary actions; sharp rates for one game family.
   DOI: [10.5281/zenodo.25105864](https://doi.org/10.5281/zenodo.25105864)
 
+- **[The Cost of Private Correlation in Coordination Games](https://github.com/tatashbar/private-correlation-cost-coordination-games)**
+  How dependent must a designer's private messages be to secure adoption in the least equilibrium when good news is rare? Measured by total correlation given the state, the least cost is a sum of log cut prices along a maximum spanning forest, group by group after a principal partition by incentive slack, up to a bounded term; for a target success probability alpha, the cost is alpha times the formula at the odds divided by alpha. Feasibility is the sequential obedience test of Morris, Oyama and Takahashi. Limits: binary actions, two states; constants not computed.
+  DOI: [10.5281/zenodo.25107860](https://doi.org/10.5281/zenodo.25107860)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
@@ -126,6 +130,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[Finite Stopping Calendars in Controlled Stochastic Games](https://github.com/tatashbar/finite-stopping-calendars-controlled-stochastic-games)**
   Can prescribed stopping in a controlled stochastic game be cut to a finite deadline? Under uniform adaptive minorization, every date-state profile has one with deadline at most of order epsilon^-2 whose law and best responses change by O(epsilon). One controlled game needs order epsilon^-1 log(1/epsilon) for date-state profiles; a reset to one state defeats every deadline. Limits: approximate law only; crude constants.
   DOI: [10.5281/zenodo.25106403](https://doi.org/10.5281/zenodo.25106403)
+
+- **[Logarithmic Periods and an Exact Equilibrium Boundary in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-cyclic-boundary-logarithmic-periods)**
+  When does a quitting game with n >= 4 players on a directed cycle have an exact Nash equilibrium? For one family of tables, exactly when all designated pair rewards vanish; then all exact equilibria are described, with block survivals fixed after the first block, periodic or not. Near an explicit table there is none, and the least period for regret epsilon is of order log(1/epsilon). Limits: one family of tables; method and upper construction from the entries above.
+  DOI: [10.5281/zenodo.25107858](https://doi.org/10.5281/zenodo.25107858)
 
 ## Macroeconomics and econometrics
 
