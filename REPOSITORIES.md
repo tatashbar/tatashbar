@@ -23,6 +23,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 - **[One Extra Seat Is Not Enough: Capacity Expansion in Matching Markets with Couples](https://github.com/tatashbar/one-extra-seat-matching-with-couples)**
   Can one extra seat per hospital always restore stability in a matching market with couples? No: two hospitals and three couples already fail, and so do four hospitals whose couples have two options on disjoint hospital pairs, at every positive baseline. In the other direction, changing each quota by at most one, up or down, always suffices with at most four hospitals, so two extra seats per hospital are the sharp bound there. Limits: BIS stability; at most four hospitals, by an exact finite census; the general signed-unit question stays open.
+  DOI: [10.5281/zenodo.25105015](https://doi.org/10.5281/zenodo.25105015)
 
 ## Auctions and fair division
 
@@ -54,6 +55,11 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
   How many private messages make the smallest equilibrium of a supermodular game reproduce a target law within eps? With a dominance state, C/eps per player suffice for every target in the closure; an exact frontier in a three-state game shows the rate cannot be improved. Limits: binary actions; lower bound for one game family and the full law.
+  DOI: [10.5281/zenodo.25105024](https://doi.org/10.5281/zenodo.25105024)
+
+- **[When Do Finitely Many Private Messages Suffice? Exact Implementation and Bounded Approximation in Coordination Games](https://github.com/tatashbar/finite-private-messages-coordination)**
+  Can private messages make the smallest equilibrium of a supermodular game reproduce a target law exactly, approximate it with one fixed number of messages, or only with ever more messages? Tests for all three questions run in time polynomial in the size of the explicit payoff table, with no dominance state assumed; every law in the closure is reached within eps with C/eps messages; and some exact targets of length O(B) need about 2^B messages. Limits: binary actions; the table grows as 2^n in the number of players; checks on small games.
+  DOI: [10.5281/zenodo.25105734](https://doi.org/10.5281/zenodo.25105734)
 
 ## Quitting games
 
