@@ -123,6 +123,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can every profile of a recursive game with publicly observed actions be replaced by a finite public controller? Yes: some finite controller preserves the outcome law, the payoffs and every player's unrestricted best-response value, from above and below, within any accuracy, also when play may never settle; strict feasibility problems become semidecidable. Limits: no existence of approximate equilibria; no explicit size bound; initial regret only.
   DOI: [10.5281/zenodo.25106140](https://doi.org/10.5281/zenodo.25106140)
 
+- **[Finite Stopping Calendars in Controlled Stochastic Games](https://github.com/tatashbar/finite-stopping-calendars-controlled-stochastic-games)**
+  Can prescribed stopping in a controlled stochastic game be cut to a finite deadline? Under uniform adaptive minorization, every date-state profile has one with deadline at most of order epsilon^-2 whose law and best responses change by O(epsilon). One controlled game needs order epsilon^-1 log(1/epsilon) for date-state profiles; a reset to one state defeats every deadline. Limits: approximate law only; crude constants.
+  DOI: [10.5281/zenodo.25106403](https://doi.org/10.5281/zenodo.25106403)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
