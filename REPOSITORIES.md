@@ -21,6 +21,9 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Men rank women, women rank dogs, dogs rank men. The note gives an instance with seven agents on each side in which every one of the 25,401,600 matchings has a blocking triple. The smallest size without a weakly stable matching is therefore 6 or 7.
   DOI: [10.5281/zenodo.24654696](https://doi.org/10.5281/zenodo.24654696) · arXiv: [2612.06382](https://arxiv.org/abs/2612.06382)
 
+- **[One Extra Seat Is Not Enough: Capacity Expansion in Matching Markets with Couples](https://github.com/tatashbar/one-extra-seat-matching-with-couples)**
+  Can one extra seat per hospital always restore stability in a matching market with couples? No: two hospitals and three couples already fail, and so do four hospitals whose couples have two options on disjoint hospital pairs, at every positive baseline. In the other direction, changing each quota by at most one, up or down, always suffices with at most four hospitals, so two extra seats per hospital are the sharp bound there. Limits: BIS stability; at most four hospitals, by an exact finite census; the general signed-unit question stays open.
+
 ## Auctions and fair division
 
 - **[Bayesian auctions earn strictly more than dominant-strategy auctions for two bidders and two uniform items: a certified gap](https://github.com/tatashbar/bic-dsic-gap-two-bidders-two-uniform-items)**
@@ -46,6 +49,11 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[A doubling construction that makes the Lemke–Howson algorithm exponential from every starting label on zero-sum games](https://github.com/tatashbar/lemke-howson-zero-sum-doubling)**
   Zero-sum games can be solved in polynomial time by linear programming. The note builds zero-sum games on which the Lemke–Howson pivoting method needs exponentially many steps from every starting label of either player, whatever rule breaks ties.
   DOI: [10.5281/zenodo.24636373](https://doi.org/10.5281/zenodo.24636373)
+
+## Information design and coordination
+
+- **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
+  How many private messages make the smallest equilibrium of a supermodular game reproduce a target law within eps? With a dominance state, C/eps per player suffice for every target in the closure; an exact frontier in a three-state game shows the rate cannot be improved. Limits: binary actions; lower bound for one game family and the full law.
 
 ## Quitting games
 
