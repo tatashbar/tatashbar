@@ -81,6 +81,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When can an exact equilibrium of a quitting game be chosen periodic? With positive reciprocal sums of solo-quit payoffs, harm by every solo quit and no gain from pair quits, every sink component has rank at least three, and at rank three or four there is an exact equilibrium periodic from the first date, with period at most 5|S| - 10. A rank-five nine-player game has an exact equilibrium but none periodic, even ultimately; its least period for regret epsilon is of order log(1/epsilon). Limits: one game at rank five; crude constants.
   DOI: [10.5281/zenodo.25080276](https://doi.org/10.5281/zenodo.25080276)
 
+- **[Joint Quitting in Approximate Equilibria of Quitting Games](https://github.com/tatashbar/quitting-games-joint-quitting)**
+  When must approximate equilibria of a quitting game let two players quit at once? Payoffs without joint quitting are exactly those of signed singleton paths, with rational certificates for the others given rational data; a six-player family without exact equilibrium needs joint quitting for some payoffs only; on two four-player boxes small regret forces joint quitting (above 0.015 at regret 0.01; above 10^-25 at regret 10^-25); rotating pairs force participation only. The thresholds are not sharp, and several constants are not computed.
+  DOI: [10.5281/zenodo.25080673](https://doi.org/10.5281/zenodo.25080673)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
