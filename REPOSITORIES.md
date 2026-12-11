@@ -61,6 +61,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can private messages make the smallest equilibrium of a supermodular game reproduce a target law exactly, approximate it with one fixed number of messages, or only with ever more messages? Tests for all three questions run in time polynomial in the size of the explicit payoff table, with no dominance state assumed; every law in the closure is reached within eps with C/eps messages; and some exact targets of length O(B) need about 2^B messages. Limits: binary actions; the table grows as 2^n in the number of players; checks on small games.
   DOI: [10.5281/zenodo.25105734](https://doi.org/10.5281/zenodo.25105734)
 
+- **[The Value of Private Message Capacity: Algebraic Criteria and a Hierarchy of Rates](https://github.com/tatashbar/private-message-capacity-hierarchy-of-rates)**
+  How fast does a designer's best payoff in the smallest equilibrium of a supermodular game improve with K private messages per player? For each d there is a fixed game in which the gap to the supremum is of order K^-d, while every fixed optimal target law still needs order 1/eps messages. Outside an algebraic exceptional set of payoff tables, log(1/eps) messages suffice for every limiting law; with two players the only rates are bounded, logarithmic and 1/eps. Limits: binary actions; one game for each d; some tests in floating point.
+  DOI: [10.5281/zenodo.25105799](https://doi.org/10.5281/zenodo.25105799)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
