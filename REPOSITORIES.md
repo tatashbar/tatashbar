@@ -73,6 +73,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How many states must a public Markov signal have to approach a given outcome of a quitting game with small regret? For each number of states the paper gives an exact criterion; in one twelve-player game, with joint quitting required to vanish, no fixed number suffices, and regret and payoff error epsilon need of order log(1/epsilon) states. Limits: one game and target for the lower bounds, initial regret only, constants not evaluated.
   DOI: [10.5281/zenodo.25077892](https://doi.org/10.5281/zenodo.25077892)
 
+- **[Private Memory Tradeoffs in Quitting Games](https://github.com/tatashbar/quitting-games-private-memory)**
+  Which players of a quitting game can be restricted to small private clocks while all others stay free? Under stated conditions, two mandatory players with fixed caps keep the regret above a positive floor, not computed; open families of 3k-player games let any one designated player use one state but no two; in a six-player subfamily one cap forces the four pair members to use order log(1/epsilon)/epsilon states, attained for each fixed cap; at one table the regret exceeds 10^-300 when both designated players use constant quit probabilities.
+  DOI: [10.5281/zenodo.25078036](https://doi.org/10.5281/zenodo.25078036)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
