@@ -77,6 +77,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much hidden shared randomness must a designer use to make adoption survive the least equilibrium when good news is rare? A finite recursive test sorts fixed games into infeasible, bounded and log2(1/p) seed entropy; feasibility is the sequential obedience test of Morris, Oyama and Takahashi. Total correlation has an expansion in iterated logarithms with at most n-1 terms, and for submodular costs seed entropy and message dependence trade off along a sharp frontier. Limits: binary actions, two states; constants not computed.
   DOI: [10.5281/zenodo.25108196](https://doi.org/10.5281/zenodo.25108196)
 
+- **[A Uniform Information Frontier for Coordination Games](https://github.com/tatashbar/uniform-information-frontier-coordination-games)**
+  How much hidden randomness and dependence among private messages does a designer need to secure a target law of adopters in the least equilibrium? A finite convex program with one cutoff across states prices both at once, up to an error that depends only on the numbers of players and states, uniformly in the prior and payoffs. For explicit tables the program's budget excess can be evaluated within an additive error in time polynomial in their length; deciding zero dependence with succinct payoffs is strongly NP-hard. Limits: binary actions; constants not optimized.
+  DOI: [10.5281/zenodo.25108379](https://doi.org/10.5281/zenodo.25108379)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
