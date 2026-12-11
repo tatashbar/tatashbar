@@ -85,6 +85,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When must approximate equilibria of a quitting game let two players quit at once? Payoffs without joint quitting are exactly those of signed singleton paths, with rational certificates for the others given rational data; a six-player family without exact equilibrium needs joint quitting for some payoffs only; on two four-player boxes small regret forces joint quitting (above 0.015 at regret 0.01; above 10^-25 at regret 10^-25); rotating pairs force participation only. The thresholds are not sharp, and several constants are not computed.
   DOI: [10.5281/zenodo.25080673](https://doi.org/10.5281/zenodo.25080673)
 
+- **[When Exact Punishment Takes Infinite Expected Time](https://github.com/tatashbar/exact-punishment-infinite-expected-time)**
+  How long must an exact punishment last when the enforcer cannot tell which of four hidden modes a deviation started? In a nine-player game the exact punishment exists, is unique up to events of probability zero and ends with probability one, but has infinite expected duration; with slack eta the least mean is of order sqrt(log(1/eta)), with a sharp constant, and a sure deadline needs order log(1/eta). Limits: one game; Nash equilibrium only.
+  DOI: [10.5281/zenodo.25101389](https://doi.org/10.5281/zenodo.25101389)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
