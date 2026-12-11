@@ -69,6 +69,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can a quitting game have no exact Nash equilibrium when one player harms several others at once, so that the players do not form a tournament? For a class of such games with four or more players, which for four players contains every game within 1/800 of an explicit table, there is no exact equilibrium in independent strategies, and every profile that is periodic from the first date and has initial regret at most a small epsilon has period at least a constant times log(1/epsilon). The constants are not evaluated, and the approximate equilibria themselves come from the tournament paper above.
   DOI: [10.5281/zenodo.25072200](https://doi.org/10.5281/zenodo.25072200)
 
+- **[Public-State Complexity of Targeted Equilibria in Quitting Games](https://github.com/tatashbar/quitting-games-public-state-complexity)**
+  How many states must a public Markov signal have to approach a given outcome of a quitting game with small regret? For each number of states the paper gives an exact criterion; in one twelve-player game, with joint quitting required to vanish, no fixed number suffices, and regret and payoff error epsilon need of order log(1/epsilon) states. Limits: one game and target for the lower bounds, initial regret only, constants not evaluated.
+  DOI: [10.5281/zenodo.25077892](https://doi.org/10.5281/zenodo.25077892)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
