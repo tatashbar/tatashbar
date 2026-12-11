@@ -73,6 +73,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How dependent must a designer's private messages be to secure adoption in the least equilibrium when good news is rare? Measured by total correlation given the state, the least cost is a sum of log cut prices along a maximum spanning forest, group by group after a principal partition by incentive slack, up to a bounded term; for a target success probability alpha, the cost is alpha times the formula at the odds divided by alpha. Feasibility is the sequential obedience test of Morris, Oyama and Takahashi. Limits: binary actions, two states; constants not computed.
   DOI: [10.5281/zenodo.25107860](https://doi.org/10.5281/zenodo.25107860)
 
+- **[Hidden Randomness in Coordination Games](https://github.com/tatashbar/hidden-randomness-coordination-games)**
+  How much hidden shared randomness must a designer use to make adoption survive the least equilibrium when good news is rare? A finite recursive test sorts fixed games into infeasible, bounded and log2(1/p) seed entropy; feasibility is the sequential obedience test of Morris, Oyama and Takahashi. Total correlation has an expansion in iterated logarithms with at most n-1 terms, and for submodular costs seed entropy and message dependence trade off along a sharp frontier. Limits: binary actions, two states; constants not computed.
+  DOI: [10.5281/zenodo.25108196](https://doi.org/10.5281/zenodo.25108196)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
