@@ -77,6 +77,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Which players of a quitting game can be restricted to small private clocks while all others stay free? Under stated conditions, two mandatory players with fixed caps keep the regret above a positive floor, not computed; open families of 3k-player games let any one designated player use one state but no two; in a six-player subfamily one cap forces the four pair members to use order log(1/epsilon)/epsilon states, attained for each fixed cap; at one table the regret exceeds 10^-300 when both designated players use constant quit probabilities.
   DOI: [10.5281/zenodo.25078036](https://doi.org/10.5281/zenodo.25078036)
 
+- **[The Rank Boundary for Periodic Equilibrium in Quitting Games](https://github.com/tatashbar/quitting-games-rank-boundary)**
+  When can an exact equilibrium of a quitting game be chosen periodic? With positive reciprocal sums of solo-quit payoffs, harm by every solo quit and no gain from pair quits, every sink component has rank at least three, and at rank three or four there is an exact equilibrium periodic from the first date, with period at most 5|S| - 10. A rank-five nine-player game has an exact equilibrium but none periodic, even ultimately; its least period for regret epsilon is of order log(1/epsilon). Limits: one game at rank five; crude constants.
+  DOI: [10.5281/zenodo.25080276](https://doi.org/10.5281/zenodo.25080276)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
