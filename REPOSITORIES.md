@@ -119,6 +119,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Where can independently randomizing opponents hold a deviator exactly to the lowest payoff they can enforce? A finite test finds these states; if the tester's control is public, one adaptive punishment attains the cap at all of them; a stationary one also needs slack that pays for leakage at a uniform rate, which holds with finitely many controls. Hidden labels lower a cap from 1 to 1/3. Limits: one deviator at a time; independence given the public record assumed; decidability only.
   DOI: [10.5281/zenodo.25106040](https://doi.org/10.5281/zenodo.25106040)
 
+- **[Finite Memory in Public Recursive Games](https://github.com/tatashbar/finite-memory-public-recursive-games)**
+  Can every profile of a recursive game with publicly observed actions be replaced by a finite public controller? Yes: some finite controller preserves the outcome law, the payoffs and every player's unrestricted best-response value, from above and below, within any accuracy, also when play may never settle; strict feasibility problems become semidecidable. Limits: no existence of approximate equilibria; no explicit size bound; initial regret only.
+  DOI: [10.5281/zenodo.25106140](https://doi.org/10.5281/zenodo.25106140)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
