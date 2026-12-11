@@ -65,6 +65,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How fast does a designer's best payoff in the smallest equilibrium of a supermodular game improve with K private messages per player? For each d there is a fixed game in which the gap to the supremum is of order K^-d, while every fixed optimal target law still needs order 1/eps messages. Outside an algebraic exceptional set of payoff tables, log(1/eps) messages suffice for every limiting law; with two players the only rates are bounded, logarithmic and 1/eps. Limits: binary actions; one game for each d; some tests in floating point.
   DOI: [10.5281/zenodo.25105799](https://doi.org/10.5281/zenodo.25105799)
 
+- **[Expected Communication in Coordination Games](https://github.com/tatashbar/expected-communication-coordination-games)**
+  How many bits must a designer send on average to coordinate players in the least equilibrium? Outcomes reachable at a bounded average cost are exactly those with a countable activation order, which may have no first step, and in generic games one budget suffices for every outcome. In a hierarchy game the least cost for payoff error eps grows like an iterated logarithm of 1/eps, but like log(1/eps) for one fixed optimal outcome; Renyi rates are exact. Limits: binary actions; sharp rates for one game family.
+  DOI: [10.5281/zenodo.25105864](https://doi.org/10.5281/zenodo.25105864)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
