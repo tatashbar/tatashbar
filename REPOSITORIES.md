@@ -81,6 +81,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much hidden randomness and dependence among private messages does a designer need to secure a target law of adopters in the least equilibrium? A finite convex program with one cutoff across states prices both at once, up to an error that depends only on the numbers of players and states, uniformly in the prior and payoffs. For explicit tables the program's budget excess can be evaluated within an additive error in time polynomial in their length; deciding zero dependence with succinct payoffs is strongly NP-hard. Limits: binary actions; constants not optimized.
   DOI: [10.5281/zenodo.25108379](https://doi.org/10.5281/zenodo.25108379)
 
+- **[When Independent Signals Cannot Reach the Limit](https://github.com/tatashbar/independent-signals-cannot-reach-the-limit)**
+  Can conditionally independent private messages reach every outcome they approach in the least equilibrium? No: with opposite favorable states, a target needs order eps^(-1/2) labels and is never reached, while correlated messages reach it exactly and one public bit repairs short targets. Exactness at K labels costs dependence of order K^-4. For one designer payoff the values are 7/5 < W_pub < 29/20, none attained. Limits: binary actions, two states; the upper bound 1.40434902 on W_pub rests on an unproved reduction.
+  DOI: [10.5281/zenodo.25108505](https://doi.org/10.5281/zenodo.25108505)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
