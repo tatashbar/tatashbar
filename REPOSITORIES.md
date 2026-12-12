@@ -93,6 +93,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Which least-equilibrium targets can independent or hidden-correlated private messages reach? NP-complete from three players; n hidden scenarios suffice, sharp for n >= 17; disclosure or opposed roles encode square-root sums and log products. The potential part's subset test uses the inequalities of Morris, Oyama and Takahashi. Limits: binary actions outside one family; hardness relative to Sqrt-Sum; equality tied to the four exponentials conjecture.
   DOI: [10.5281/zenodo.25109693](https://doi.org/10.5281/zenodo.25109693)
 
+- **[Finite Recoding of Private Signals: Exact Rationalizability and Uniform Alphabet Bounds](https://github.com/tatashbar/finite-private-signals-rationalizability-alphabet-bounds)**
+  Finite local recodings keep each type's terminal ICR set exactly (standard Borel types) but can fail for partially correlated rationalizability. A fixed game needs unboundedly many labels, as in our earlier exact-targets text; here the targets have independent implementations. Two players, two states and a common favorable state: 12 labels suffice; the eps^(-1/2) three-state rate extends our two-state independent-signals result. Limits: binary actions; rings proved for one-sided effects only, general rings sketched.
+  DOI: [10.5281/zenodo.25110104](https://doi.org/10.5281/zenodo.25110104)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
