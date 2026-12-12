@@ -51,6 +51,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Zero-sum games can be solved in polynomial time by linear programming. The note builds zero-sum games on which the Lemke–Howson pivoting method needs exponentially many steps from every starting label of either player, whatever rule breaks ties.
   DOI: [10.5281/zenodo.24636373](https://doi.org/10.5281/zenodo.24636373)
 
+- **[The Typical Random Game Has Fewer Nash Equilibria Than the Average](https://github.com/tatashbar/typical-random-game-fewer-nash-equilibria)**
+  In an n x n game with Gaussian payoffs the mean number of Nash equilibria grows like e^{0.2816n}. A typical game has at most e^{0.2791n} with high probability, as Berg's replica computation indicates; the key is to condition on the row and column sums that all equilibria share. The second-moment exponent exists and is at least 0.5715780, and counts with supports of size n^iota concentrate. Constants are certified by ball arithmetic. Limits: Gaussian payoffs only; no exponential lower bound and no typical rate.
+  DOI: [10.5281/zenodo.25111642](https://doi.org/10.5281/zenodo.25111642)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
