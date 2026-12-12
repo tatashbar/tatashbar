@@ -85,6 +85,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can conditionally independent private messages reach every outcome they approach in the least equilibrium? No: with opposite favorable states, a target needs order eps^(-1/2) labels and is never reached, while correlated messages reach it exactly and one public bit repairs short targets. Exactness at K labels costs dependence of order K^-4. For one designer payoff the values are 7/5 < W_pub < 29/20, none attained. Limits: binary actions, two states; the upper bound 1.40434902 on W_pub rests on an unproved reduction.
   DOI: [10.5281/zenodo.25108505](https://doi.org/10.5281/zenodo.25108505)
 
+- **[When Does a Finite Seed Suffice? Statewise Constraints in Coordination Games](https://github.com/tatashbar/finite-seed-statewise-constraints-coordination-games)**
+  As a reserve-state bonus vanishes, can a fixed target be implemented with a bounded number of hidden product components in chosen states? An exact test, polynomial in explicit tables, decides it via path flows on subset graphs; caps that hold for each state alone can fail together, and any nonempty downward-closed family of non-reserve state sets arises. Covers free public signals. Limits: binary actions; scale extensions proved via changes to the main proof.
+  DOI: [10.5281/zenodo.25108768](https://doi.org/10.5281/zenodo.25108768)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
