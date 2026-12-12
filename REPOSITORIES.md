@@ -97,6 +97,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Finite local recodings keep each type's terminal ICR set exactly (standard Borel types) but can fail for partially correlated rationalizability. A fixed game needs unboundedly many labels, as in our earlier exact-targets text; here the targets have independent implementations. Two players, two states and a common favorable state: 12 labels suffice; the eps^(-1/2) three-state rate extends our two-state independent-signals result. Limits: binary actions; rings proved for one-sided effects only, general rings sketched.
   DOI: [10.5281/zenodo.25110104](https://doi.org/10.5281/zenodo.25110104)
 
+- **[Finite Private Implementation Is Undecidable: A Fixed-Game Result for Partially Correlated Rationalizability](https://github.com/tatashbar/finite-private-implementation-undecidable)**
+  In one fixed two-player game, can an outcome under interim partially correlated rationalizability be implemented exactly with finite conditionally independent signals? Every target in the family has a countable design; a finite one exists exactly when a fixed universal counter program halts, so recognizing them is complete for r.e. sets, given a quoted universality fact. Public disclosure does not help; finite approximations need logarithmically many extra labels. Limits: two players, independent signals, exact targets; a vast game.
+  DOI: [10.5281/zenodo.25110340](https://doi.org/10.5281/zenodo.25110340)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
