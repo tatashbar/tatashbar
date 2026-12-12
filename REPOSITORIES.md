@@ -89,6 +89,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   As a reserve-state bonus vanishes, can a fixed target be implemented with a bounded number of hidden product components in chosen states? An exact test, polynomial in explicit tables, decides it via path flows on subset graphs; caps that hold for each state alone can fail together, and any nonempty downward-closed family of non-reserve state sets arises. Covers free public signals. Limits: binary actions; scale extensions proved via changes to the main proof.
   DOI: [10.5281/zenodo.25108768](https://doi.org/10.5281/zenodo.25108768)
 
+- **[Private Information and the Limits of Coordination: Exact Implementation, Hidden Correlation, and Computation](https://github.com/tatashbar/private-information-limits-of-coordination)**
+  Which least-equilibrium targets can independent or hidden-correlated private messages reach? NP-complete from three players; n hidden scenarios suffice, sharp for n >= 17; disclosure or opposed roles encode square-root sums and log products. The potential part's subset test uses the inequalities of Morris, Oyama and Takahashi. Limits: binary actions outside one family; hardness relative to Sqrt-Sum; equality tied to the four exponentials conjecture.
+  DOI: [10.5281/zenodo.25109693](https://doi.org/10.5281/zenodo.25109693)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
