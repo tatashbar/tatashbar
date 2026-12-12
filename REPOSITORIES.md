@@ -167,6 +167,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When does a quitting game with n >= 4 players on a directed cycle have an exact Nash equilibrium? For one family of tables, exactly when all designated pair rewards vanish; then all exact equilibria are described, with block survivals fixed after the first block, periodic or not. Near an explicit table there is none, and the least period for regret epsilon is of order log(1/epsilon). Limits: one family of tables; method and upper construction from the entries above.
   DOI: [10.5281/zenodo.25107858](https://doi.org/10.5281/zenodo.25107858)
 
+- **[Identifying a Deviator in a Coalition: Sharp False-Blame Bounds and an Application to Stochastic Games](https://github.com/tatashbar/identifying-deviator-coalition)**
+  Can a public record of play name a deviator when several players coordinate? One likelihood rule, blind to the coalition, names a given honest player with probability at most p^(1/(k+1)) against k deviators; the exponent is sharp, which answers for k = n-1 a question of Alon, Gunby, He, Shmaya and Solan. In stochastic games it shows that limit payoffs of fast-absorbing discounted approximate equilibria are uniform equilibrium payoffs, the discounted counterpart of a finite-horizon result in a public repository. Limits: unilateral deviations; critical timescales open.
+  DOI: [10.5281/zenodo.25134285](https://doi.org/10.5281/zenodo.25134285)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
