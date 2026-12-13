@@ -187,6 +187,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   A note. Can a committee be both core-stable and priceable? If the supporter sets of the candidates are laminar and at least k candidates are approved, the Method of Equal Shares at its critical price gives a committee that is core-stable and priceable, and for rational weights also stable-priceable and core+; on party lists it is D'Hondt. Known before: the core on these profiles for rational weights (Pierczyński and Skowron), core with priceability on party-approval profiles (Gölz and Yaghoubizade). Limits: the general question stays open; beyond laminar profiles only a conditional result.
   DOI: [10.5281/zenodo.25141184](https://doi.org/10.5281/zenodo.25141184)
 
+## General equilibrium
+
+- **[Curvature Bounds for Unique Equilibrium with Separable Utilities: A Uniform Bound of Two and Sharp Frontiers for Two and Three Goods](https://github.com/tatashbar/curvature-bounds-unique-equilibrium)**
+  How much relative risk aversion can each good carry before an exchange economy with separable Inada utilities has several equilibria? RRA at most 2 gives a unique, regular, stable equilibrium for any number of goods; for two goods the exact frontier is 1/R1 + 1/R2 >= 1, for three the same condition pair by pair. Known before: RRA below 4 with collinear endowments, connected equilibria for CES, a common HARA utility with two goods. Limits: with four goods the pairwise condition is no longer sufficient, the critical bound lies at least 0.27 to 0.70 percent inside it; exact frontier open.
+  DOI: [10.5281/zenodo.25142996](https://doi.org/10.5281/zenodo.25142996)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
