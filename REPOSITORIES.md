@@ -175,6 +175,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Which laws of terminal outcomes, never-ending play included, are limits of ordinary Nash play with vanishing regret in recursive games? Under a common return state, exactly the laws for which a finite measure on a compact graph of excursion summaries satisfies one occupation identity; every solution has bounded mass, and both directions are proved. Payoff versions and most devices are in a public repository and a companion text. Limits: no existence result; without the return state only necessity is proved.
   DOI: [10.5281/zenodo.25139020](https://doi.org/10.5281/zenodo.25139020)
 
+## Stochastic games and verification
+
+- **[Quantitative Verification of Independently Randomised Teams: A Nested Fixed-Point Test for Strict Safety Thresholds without Shared Randomness](https://github.com/tatashbar/independently-randomised-teams-strict-safety)**
+  Can a team without shared randomness keep a set unreached with probability strictly above a threshold against every opponent? At the team's value the answer is given by a nested fixed-point test; the problem is complete for the existential theory of the reals, and full quantitative IRATL is P^ER-complete. Question posed by Brice, Henzinger, Montaseri, Shafiee and Thejaswini; one-player case, with observed actions, by Asadi, Brice and Henzinger. Limits: explicit arenas, state-only histories; strict reachability complexity not addressed.
+  DOI: [10.5281/zenodo.25139723](https://doi.org/10.5281/zenodo.25139723)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
