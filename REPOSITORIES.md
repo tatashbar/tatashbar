@@ -231,6 +231,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In heterogeneous-agent New Keynesian models the Taylor principle is a lower bound on the inflation coefficient of the policy rule. An upper bound can also exist: very aggressive rules behave like strict inflation targeting. If the symbol of strict inflation targeting has opposite signs at frequency zero and at the two-period frequency, no bounded equilibrium exists above a finite coefficient. A standard one-asset model has such a bound; equity revaluation removes it in a two-asset model.
   DOI: [10.5281/zenodo.24870325](https://doi.org/10.5281/zenodo.24870325)
 
+- **[Linearizing Heterogeneous-Agent Models in Aggregate Shocks: Continuous Income, Finite Grids, and a Closed-Form Laboratory](https://github.com/tatashbar/linearizing-heterogeneous-agent-models)**
+  When is the first-order (sequence-space) linearization of a borrowing-constrained household block accurate to second order? The block is strictly differentiable exactly when no atom of the stationary law sits on a kink; with finite income grids discount factors with such an atom are dense in an overlap regime that Tauchen-7 calibrations reach, so no locally uniform bound exists there, while continuous i.i.d. income gives one. Known before: countably many atoms on grids; differentiability assumed. Limits: partial equilibrium; computer-assisted parts at one calibration.
+  DOI: [10.5281/zenodo.25167769](https://doi.org/10.5281/zenodo.25167769)
+
 ### Sovereign debt
 
 - **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
