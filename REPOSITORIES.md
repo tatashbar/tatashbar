@@ -181,6 +181,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can a team without shared randomness keep a set unreached with probability strictly above a threshold against every opponent? At the team's value the answer is given by a nested fixed-point test; the problem is complete for the existential theory of the reals, and full quantitative IRATL is P^ER-complete. Question posed by Brice, Henzinger, Montaseri, Shafiee and Thejaswini; one-player case, with observed actions, by Asadi, Brice and Henzinger. Limits: explicit arenas, state-only histories; strict reachability complexity not addressed.
   DOI: [10.5281/zenodo.25139723](https://doi.org/10.5281/zenodo.25139723)
 
+## Voting and committee elections
+
+- **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
+  A note. Can a committee be both core-stable and priceable? If the supporter sets of the candidates are laminar and at least k candidates are approved, the Method of Equal Shares at its critical price gives a committee that is core-stable and priceable, and for rational weights also stable-priceable and core+; on party lists it is D'Hondt. Known before: the core on these profiles for rational weights (Pierczyński and Skowron), core with priceability on party-approval profiles (Gölz and Yaghoubizade). Limits: the general question stays open; beyond laminar profiles only a conditional result.
+  DOI: [10.5281/zenodo.25141184](https://doi.org/10.5281/zenodo.25141184)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
