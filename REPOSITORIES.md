@@ -192,6 +192,9 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[Curvature Bounds for Unique Equilibrium with Separable Utilities: A Uniform Bound of Two and Sharp Frontiers for Two and Three Goods](https://github.com/tatashbar/curvature-bounds-unique-equilibrium)**
   How much relative risk aversion can each good carry before an exchange economy with separable Inada utilities has several equilibria? RRA at most 2 gives a unique, regular, stable equilibrium for any number of goods; for two goods the exact frontier is 1/R1 + 1/R2 >= 1, for three the same condition pair by pair. Known before: RRA below 4 with collinear endowments, connected equilibria for CES, a common HARA utility with two goods. Limits: with four goods the pairwise condition is no longer sufficient, the critical bound lies at least 0.27 to 0.70 percent inside it; exact frontier open.
   DOI: [10.5281/zenodo.25142996](https://doi.org/10.5281/zenodo.25142996)
+- **[Uniqueness of Equilibrium with Many Goods and One Highly Curved Good: An Explicit Curvature Bound from Bregman Divergences](https://github.com/tatashbar/many-goods-curvature-bound)**
+  If one good's components have RRA at most p > 2 and all others at most q <= p/(p-1), with (1/q - 1/p)(q - 1)^(p/(p-2)) <= 1/p + 1/q - 1, the equilibrium is unique and regular for any number of goods (q up to 3 - sqrt 3 at p = 4), and no larger q works for all numbers of goods. Known before: the uniform bound 2, the pairwise frontier for two and three goods and its failure with four, and the constant as the symmetry coefficient of a Bregman divergence. Limits: frontier for a fixed number of goods open; four-good brackets only at p = 3 and 6.
+  DOI: [10.5281/zenodo.25167256](https://doi.org/10.5281/zenodo.25167256)
 
 ## Macroeconomics and econometrics
 
