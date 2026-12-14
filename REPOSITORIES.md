@@ -181,6 +181,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can a team without shared randomness keep a set unreached with probability strictly above a threshold against every opponent? At the team's value the answer is given by a nested fixed-point test; the problem is complete for the existential theory of the reals, and full quantitative IRATL is P^ER-complete. Question posed by Brice, Henzinger, Montaseri, Shafiee and Thejaswini; one-player case, with observed actions, by Asadi, Brice and Henzinger. Limits: explicit arenas, state-only histories; strict reachability complexity not addressed.
   DOI: [10.5281/zenodo.25139723](https://doi.org/10.5281/zenodo.25139723)
 
+- **[Approximate Nash Equilibrium Without Observable Mixing: An Existence Theorem for Binary Three-Player Games with Two Live States](https://github.com/tatashbar/approximate-equilibrium-three-player-two-live-states)**
+  Every three-player recursive stochastic game with two nonabsorbing states, two actions per player and state and nonnegative terminal rewards has a uniform approximate Nash equilibrium when only realized actions and states are observed. The proof builds on the case of one nonabsorbing state (Solan 1999). Limits: binary actions, two states, three players, nonnegative rewards; a long written proof, read twice with AI assistance, awaiting outside verification.
+  DOI: [10.5281/zenodo.25175665](https://doi.org/10.5281/zenodo.25175665)
+
 ## Voting and committee elections
 
 - **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
