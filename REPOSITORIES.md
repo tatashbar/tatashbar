@@ -190,7 +190,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   DOI: [10.5281/zenodo.25175665](https://doi.org/10.5281/zenodo.25175665)
 
 - **[How Long Does Approximate Equilibrium Take? Polynomial Horizons and Sharp Memory Separations in Recursive Stochastic Games](https://github.com/tatashbar/polynomial-horizons-memory-separations-recursive-games)**
-  Horizon and memory of uniform approximate equilibria: for three-player recursive games with two live states, a polynomial bound in 1/epsilon and 1/kappa; on a fixed game, order epsilon^-3 with one bit against epsilon^-4 for date-and-state play, k+1 against 2^k with k states. Version 1.1: order epsilon^-2 for every fixed game with one live state (best possible in general), epsilon^-3 for two live states if discounted equilibria keep crossing both ways as discount factors tend to one. Constants game-dependent or not computed. Revises version 1.3.
+  Horizon and memory of uniform approximate equilibria in three-player recursive games: with two live states polynomial in 1/(epsilon kappa); on a fixed game order epsilon^-3 with one bit against order epsilon^-4 for date-and-state play. Version 1.2 adds order epsilon^-2 for any number of live states without a closed set (payoff-independent constant, exponent best possible), a second game needing order epsilon^-3, order epsilon^-(Upsilon+1) under a weighted payoff condition, and certified intervals for the least regret. Revises version 1.3.
   DOI: [10.5281/zenodo.25183884](https://doi.org/10.5281/zenodo.25183884)
 
 ## Voting and committee elections
