@@ -189,6 +189,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Every three-player recursive stochastic game with two nonabsorbing states, two actions per player and state and nonnegative terminal rewards has a uniform approximate Nash equilibrium when only realized actions and states are observed. The proof builds on the case of one nonabsorbing state (Solan 1999). Limits: binary actions, two states, three players, nonnegative rewards; a long written proof, read twice with AI assistance, awaiting outside verification.
   DOI: [10.5281/zenodo.25175665](https://doi.org/10.5281/zenodo.25175665)
 
+- **[How Long Does Approximate Equilibrium Take? Polynomial Horizons and Sharp Memory Separations in Recursive Stochastic Games](https://github.com/tatashbar/polynomial-horizons-memory-separations-recursive-games)**
+  How long a horizon and how much memory do uniform approximate equilibria need? For three-player recursive games with two live states, a polynomial bound in 1/epsilon and 1/kappa; on a fixed game, order epsilon^-3 with one bit against epsilon^-4 for date-and-state play, and k+1 against 2^k with k states. Asymptotic only; constants not computed. Revises version 1.3.
+  DOI: [10.5281/zenodo.25183884](https://doi.org/10.5281/zenodo.25183884)
+
 ## Voting and committee elections
 
 - **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
