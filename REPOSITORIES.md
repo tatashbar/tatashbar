@@ -211,8 +211,8 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 ## Random assignment and combinatorial optimization
 
-- **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
-  Work in progress; a revised version is expected within a day or two. For the cheapest k-edge matching in an m by n matrix of independent exponential costs, Wästlund (arXiv:2602.07563) observed that the cumulants divided by p! appeared log-concave. For k = 1, 2, 3 the opposite strict inequality holds at every order and for every m and n; the 2 x 2 case already gives -97/3072 at order two. The proof is analytic for k at most 2 and computer-assisted for k = 3. Nothing is claimed for k of 4 or more, and the numbered conjectures of that work are not touched.
+- **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Sizes up to Three, Sizes Seven and Eight, and Every Size in Elongated Rectangles](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
+  For the cheapest k-edge matching in an m by n matrix of independent exponential costs, Wästlund (arXiv:2602.07563) observed that the cumulants divided by p! appeared log-concave. The opposite strict inequality holds at every order: for k = 1, 2, 3, 7 and 8 for every m and n, and for every k of 2 or more when one side of the rectangle is long enough (an explicit threshold). The 2 x 2 case already gives -97/3072 at order two. The proof is analytic for k at most 2 and for the long rectangles, and computer-assisted for k = 3, 7 and 8. Shorter rectangles for the other sizes are not treated, and the numbered conjectures of that work are not refuted.
   DOI: [10.5281/zenodo.25248767](https://doi.org/10.5281/zenodo.25248767)
 
 ## Macroeconomics and econometrics
