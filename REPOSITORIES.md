@@ -209,6 +209,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   If one good's components have RRA at most p > 2 and all others at most q <= p/(p-1), with (1/q - 1/p)(q - 1)^(p/(p-2)) <= 1/p + 1/q - 1, the equilibrium is unique and regular for any number of goods (q up to 3 - sqrt 3 at p = 4), and no larger q works for all numbers of goods. Known before: the uniform bound 2, the pairwise frontier for two and three goods and its failure with four, and the constant as the symmetry coefficient of a Bregman divergence. Limits: frontier for a fixed number of goods open; four-good brackets only at p = 3 and 6.
   DOI: [10.5281/zenodo.25167256](https://doi.org/10.5281/zenodo.25167256)
 
+## Random assignment and combinatorial optimization
+
+- **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings of Size at Most Three](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
+  Work in progress; a revised version is expected within a day or two. For the cheapest k-edge matching in an m by n matrix of independent exponential costs, Wästlund (arXiv:2602.07563) observed that the cumulants divided by p! appeared log-concave. For k = 1, 2, 3 the opposite strict inequality holds at every order and for every m and n; the 2 x 2 case already gives -97/3072 at order two. The proof is analytic for k at most 2 and computer-assisted for k = 3. Nothing is claimed for k of 4 or more, and the numbered conjectures of that work are not touched.
+  DOI: [10.5281/zenodo.25248767](https://doi.org/10.5281/zenodo.25248767)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
