@@ -113,6 +113,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In one fixed two-player game, can an outcome under interim partially correlated rationalizability be implemented exactly with finite conditionally independent signals? Every target in the family has a countable design; a finite one exists exactly when a fixed universal counter program halts, so recognizing them is complete for r.e. sets, given a quoted universality fact. Public disclosure does not help; finite approximations need logarithmically many extra labels. Limits: two players, independent signals, exact targets; a vast game.
   DOI: [10.5281/zenodo.25110340](https://doi.org/10.5281/zenodo.25110340)
 
+- **[The Limits of Revelation: Communication, Approximate Incentives, and Full Implementation](https://github.com/tatashbar/limits-of-revelation-communication-implementation)**
+  The revelation principle preserves outcomes, not the communication needed to reach them. How much is lost when a seller and a buyer must report simultaneously and incentives are ex post? With 2^q services, interaction needs q+1 bits and simultaneous reports 2^q+q, an example of Conitzer and Sandholm. New here: the exact frontier with a positive seller rent, the asymptotic frontier under approximate incentives, a threshold below which the guaranteed welfare over all equilibria is zero, and NP-hardness of robust design. Limits: one seller, one buyer, finitely many types; some constructions are existence proofs.
+  DOI: [10.5281/zenodo.25258722](https://doi.org/10.5281/zenodo.25258722)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
