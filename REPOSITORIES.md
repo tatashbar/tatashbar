@@ -317,6 +317,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can the Aiyagari model with production have several stationary equilibria that all have a positive net interest rate? It has been conjectured that multiplicity requires negative net returns. With three or more wage states it does not: there are economies with at least 2n-3 positive-return equilibria and none at a nonpositive rate. Two examples are certified by interval arithmetic. Limits: the examples need extreme parameters (risk aversion 200 and more); the two-state case stays open.
   DOI: [10.5281/zenodo.25306843](https://doi.org/10.5281/zenodo.25306843)
 
+- **[When is the heterogeneous-agent Taylor principle exact? A frequency-domain condition and a counterexample](https://github.com/tatashbar/hank-taylor-principle-exactness)**
+  Auclert, Rognlie and Straub proposed that a heterogeneous-agent New Keynesian economy is determinate exactly when its symbol is positive at frequency zero. A condition on the phase of one function of frequency makes this threshold exact for every slope of the Phillips curve. It is exact in a Bewley economy with log utility and bonds in zero net supply whenever the natural-rate block is well posed, and it can fail when the real rate moves interest income between groups with different asset demands. Limits: the analysis is local; the counterexample has wealth in the utility function and is not the standard Bewley economy, for which the question stays open.
+  DOI: [10.5281/zenodo.25308086](https://doi.org/10.5281/zenodo.25308086)
+
 ### Sovereign debt
 
 - **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
