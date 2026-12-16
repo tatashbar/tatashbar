@@ -25,9 +25,9 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can one extra seat per hospital always restore stability in a matching market with couples? No: two hospitals and three couples already fail, and so do four hospitals whose couples have two options on disjoint hospital pairs, at every positive baseline. In the other direction, changing each quota by at most one, up or down, always suffices with at most four hospitals, so two extra seats per hospital are the sharp bound there. Limits: BIS stability; at most four hospitals, by an exact finite census; the general signed-unit question stays open.
   DOI: [10.5281/zenodo.25105015](https://doi.org/10.5281/zenodo.25105015)
 
-- **[How Much Coordination Can Finite Knowledge Guarantee? Sharp Bounds on Welfare under Common Belief](https://github.com/tatashbar/finite-knowledge-coordination)**
-  Two players can take a safe payoff or join a project that pays only if both join and the state is favorable. How much can they lose in the best equilibrium when they know the favorable event to depth k and hold it in common p-belief? The exact worst case is given. The known confidence levels that guarantee coordination are sharp at every finite depth; below them the full loss can persist when the safe payoff is at least one half, and a geometric bound holds when it is smaller. Limits: one payoff matrix, finite common-prior models, worst cases over information structures that may change with k.
-  DOI: [10.5281/zenodo.25263271](https://doi.org/10.5281/zenodo.25263271)
+- **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Selected Sizes, Long Rectangles, and the Square Assignment Cost](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
+  For the cheapest k-edge matching in an m by n matrix of independent exponential costs, Wästlund (arXiv:2602.07563) observed that the cumulants divided by p! appeared log-concave. The opposite strict inequality holds at every order for k = 1, 2, 3, 7, 8 and 9, and for every k of 2 or more when the longer side is long enough. The full summary, with the exact ranges and the limits, is under [Random assignment and combinatorial optimization](#random-assignment-and-combinatorial-optimization).
+  DOI: [10.5281/zenodo.25248767](https://doi.org/10.5281/zenodo.25248767)
 
 ## Auctions and fair division
 
@@ -124,6 +124,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[The Limits of Revelation: Communication, Approximate Incentives, and Full Implementation](https://github.com/tatashbar/limits-of-revelation-communication-implementation)**
   The revelation principle preserves outcomes, not the communication needed to reach them. How much is lost when a seller and a buyer must report simultaneously and incentives are ex post? With 2^q services, interaction needs q+1 bits and simultaneous reports 2^q+q, an example of Conitzer and Sandholm. New here: the exact frontier with a positive seller rent, the asymptotic frontier under approximate incentives, a threshold below which the guaranteed welfare over all equilibria is zero, and NP-hardness of robust design. Limits: one seller, one buyer, finitely many types; some constructions are existence proofs.
   DOI: [10.5281/zenodo.25258722](https://doi.org/10.5281/zenodo.25258722)
+
+- **[How Much Coordination Can Finite Knowledge Guarantee? Sharp Bounds on Welfare under Common Belief](https://github.com/tatashbar/finite-knowledge-coordination)**
+  Two players can take a safe payoff or join a project that pays only if both join and the state is favorable. How much can they lose in the best equilibrium when they know the favorable event to depth k and hold it in common p-belief? The exact worst case is given. The known confidence levels that guarantee coordination are sharp at every finite depth; below them the full loss can persist when the safe payoff is at least one half, and a geometric bound holds when it is smaller. Limits: one payoff matrix, finite common-prior models, worst cases over information structures that may change with k.
+  DOI: [10.5281/zenodo.25263271](https://doi.org/10.5281/zenodo.25263271)
 
 ## Quitting games
 
