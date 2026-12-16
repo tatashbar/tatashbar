@@ -387,6 +387,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Across steady states of the search and matching model, the response of labor market tightness to productivity is limited by the fundamental surplus. When productivity moves at random, the same bound holds in every state under two conditions, on wages and on the process, and examples show that neither can simply be dropped. If productivity can fall below the value of home production the bound can fail, and a sharp replacement holds for the log-autoregression. Limits: exogenous separation and Nash bargaining in every period; no calibration.
   DOI: [10.5281/zenodo.25306373](https://doi.org/10.5281/zenodo.25306373)
 
+- **[Capped Matching Probabilities and Multiple Equilibria in the Search and Matching Model](https://github.com/tatashbar/capped-matching-multiple-equilibria)**
+  In discrete time the Cobb-Douglas matching function is often cut off so that its probabilities stay at or below one. The cut-off is not neutral: when vacancies are filled with certainty, one value of a job is consistent with many levels of hiring. The paper gives conditions under which every job-finding probability is an equilibrium outcome, conditions for uniqueness, and cycles in unemployment without shocks. Limits: theory with risk-neutral agents; the example is not a calibration.
+  DOI: [10.5281/zenodo.25306559](https://doi.org/10.5281/zenodo.25306559)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
