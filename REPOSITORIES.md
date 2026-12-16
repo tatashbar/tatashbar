@@ -313,6 +313,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In models where wealth grows at random and is reset by a death or a bankruptcy, what does one survey of wealth say about the time since the last reset? With known volatility the ages are identified, but when wealth is seen only inside a band the mean age is learned more slowly than at any power of the sample size, and more slowly still when the noise variance is unknown. Limits: one simple model, no data; the rates are about worst cases.
   DOI: [10.5281/zenodo.25305683](https://doi.org/10.5281/zenodo.25305683)
 
+- **[Multiple Stationary Equilibria with Positive Interest Rates in the Aiyagari Model](https://github.com/tatashbar/aiyagari-positive-return-multiplicity)**
+  Can the Aiyagari model with production have several stationary equilibria that all have a positive net interest rate? It has been conjectured that multiplicity requires negative net returns. With three or more wage states it does not: there are economies with at least 2n-3 positive-return equilibria and none at a nonpositive rate. Two examples are certified by interval arithmetic. Limits: the examples need extreme parameters (risk aversion 200 and more); the two-state case stays open.
+  DOI: [10.5281/zenodo.25306843](https://doi.org/10.5281/zenodo.25306843)
+
 ### Sovereign debt
 
 - **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
