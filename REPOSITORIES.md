@@ -63,6 +63,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much does a Nash equilibrium tell us about what people will choose and what they can guarantee? This note checks Nash's three early existence arguments, runs sixteen strategic tests and recomputes the three-person poker calculations of Nash and Shapley. The existence arguments are correct; a few printed slips (a reversed dominance comparison, stale cross-references and a payoff formula that does not conserve chips) do not affect them. In the poker game with an ante of at least four bets, all three players break even in the always-bet equilibrium, yet two of them cannot guarantee that outcome against coordinated opponents, and the note gives their exact security levels (for one of these two the failure was reported earlier). It also gives two sharp bounds, on the probability of exact balance under independent randomization and on the step of Nash's fixed-point map for one player. The two bounds are proved in the text and are not formalized. A note, not yet peer reviewed.
   DOI: [10.5281/zenodo.25253437](https://doi.org/10.5281/zenodo.25253437)
 
+- **[The Cost of Private Randomization: Sharp Regret Bounds for Mean-Variance Games](https://github.com/tatashbar/cost-of-private-randomization)**
+  When players dislike variance, tossing a coin between two equally good actions has a cost, and an exact equilibrium may not exist. How close can independent play come? For the evaluation E X - λ Var X and payoffs in [0,1], the worst case over all finite games is exactly λ³/64 for 0 ≤ λ ≤ 1, attained by a two-by-two game for each λ. With half the Gini mean difference as the penalty, the worst case is linear in λ, with coefficient 1/16 in the limit. Limits: worst cases on a fixed payoff scale; the Gini bound is not shown to be sharp at a fixed λ.
+  DOI: [10.5281/zenodo.25262733](https://doi.org/10.5281/zenodo.25262733)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
