@@ -305,6 +305,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When is the first-order (sequence-space) linearization of a borrowing-constrained household block accurate to second order? The block is strictly differentiable exactly when no atom of the stationary law sits on a kink; with finite income grids discount factors with such an atom are dense in an overlap regime that Tauchen-7 calibrations reach, so no locally uniform bound exists there, while continuous i.i.d. income gives one. Known before: countably many atoms on grids; differentiability assumed. Limits: partial equilibrium; computer-assisted parts at one calibration.
   DOI: [10.5281/zenodo.25167769](https://doi.org/10.5281/zenodo.25167769)
 
+- **[Time Since a Wealth Reset from One Cross-Section: Identification and Minimax Rates](https://github.com/tatashbar/wealth-reset-age-cross-section)**
+  In models where wealth grows at random and is reset by a death or a bankruptcy, what does one survey of wealth say about the time since the last reset? With known volatility the ages are identified, but when wealth is seen only inside a band the mean age is learned more slowly than at any power of the sample size, and more slowly still when the noise variance is unknown. Limits: one simple model, no data; the rates are about worst cases.
+  DOI: [10.5281/zenodo.25305683](https://doi.org/10.5281/zenodo.25305683)
+
 ### Sovereign debt
 
 - **[The limits of sovereign debt restructuring and optimal borrowing under repeated shocks](https://github.com/tatashbar/sovereign-debt-restructuring-limits)**
