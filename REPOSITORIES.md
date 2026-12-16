@@ -359,6 +359,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In the leader-follower model of Liu, Mian and Sufi (2022), growth falls to the diffusion rate as the interest rate goes to zero. When a follower's success closes the whole gap with a constant probability p and the cost of effort is strictly convex, low-rate growth has a floor in every symmetric stationary Markov perfect equilibrium, uniform in p on (0, 0.05]; the floor bites only for rates of order p^3. On a certified branch of equilibria at p = 0, growth stays below about a third of that floor for rates between 0.0003 and 0.1, given three tail lemmas stated as hypotheses.
   DOI: [10.5281/zenodo.24991749](https://doi.org/10.5281/zenodo.24991749)
 
+- **[What Task Data Reveal about Explosive Growth in Automated Research](https://github.com/tatashbar/task-data-explosive-research-growth)**
+  If machines take over research tasks, can knowledge reach infinity in finite time, and can data tell? In a task model in which compute is shared between goods and research, data on prices, output and task assignments identify machine productivity up to the hardest task that machines already perform, and nothing beyond it. Whether finite-time escape is feasible depends on the tail beyond that point, so two economies can agree on all such data and differ in whether escape is possible. Limits: feasibility, not the choice of a planner or a market; the example is constructed.
+  DOI: [10.5281/zenodo.25305011](https://doi.org/10.5281/zenodo.25305011)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
