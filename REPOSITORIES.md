@@ -363,6 +363,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   If machines take over research tasks, can knowledge reach infinity in finite time, and can data tell? In a task model in which compute is shared between goods and research, data on prices, output and task assignments identify machine productivity up to the hardest task that machines already perform, and nothing beyond it. Whether finite-time escape is feasible depends on the tail beyond that point, so two economies can agree on all such data and differ in whether escape is possible. Limits: feasibility, not the choice of a planner or a market; the example is constructed.
   DOI: [10.5281/zenodo.25305011](https://doi.org/10.5281/zenodo.25305011)
 
+- **[Research near a knowledge ceiling in a Ramsey model with rival research capital](https://github.com/tatashbar/research-near-knowledge-ceiling-ramsey)**
+  Capital can produce goods or be moved into a laboratory. If knowledge can rise only a little above its present level, is it worth paying for the last ideas? The first-order value of a small ceiling is found exactly, for every timing of research. It leads to one cutoff stock of capital: near the ceiling, research has positive value when the path without research passes the cutoff, and poorer economies that will pass it postpone research. Limits: the results hold for small ceilings; the examples are constructed.
+  DOI: [10.5281/zenodo.25305675](https://doi.org/10.5281/zenodo.25305675)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
