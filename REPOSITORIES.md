@@ -371,6 +371,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Capital can produce goods or be moved into a laboratory. If knowledge can rise only a little above its present level, is it worth paying for the last ideas? The first-order value of a small ceiling is found exactly, for every timing of research. It leads to one cutoff stock of capital: near the ceiling, research has positive value when the path without research passes the cutoff, and poorer economies that will pass it postpone research. Limits: the results hold for small ceilings; the examples are constructed.
   DOI: [10.5281/zenodo.25305675](https://doi.org/10.5281/zenodo.25305675)
 
+### Asset bubbles
+
+- **[Two Equilibria at One Asset Price in an Overlapping-Generations Economy with Capital and a Dividend-Paying Asset](https://github.com/tatashbar/two-equilibria-dividend-asset-olg)**
+  In Tirole's economy with capital and an asset that pays dividends, does the initial asset price determine the equilibrium? It does when saving rises with the interest rate. When saving falls with the interest rate, two equilibria can share the same initial capital and the same initial price, with bubbles of different size; a sharp bound on the return to capital rules this out when net investment is not negative. One example is proved with interval arithmetic. Limits: deterministic dividends; the example needs very high returns.
+  DOI: [10.5281/zenodo.25305697](https://doi.org/10.5281/zenodo.25305697)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
