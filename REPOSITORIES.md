@@ -381,6 +381,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In Tirole's economy with capital and an asset that pays dividends, does the initial asset price determine the equilibrium? It does when saving rises with the interest rate. When saving falls with the interest rate, two equilibria can share the same initial capital and the same initial price, with bubbles of different size; a sharp bound on the return to capital rules this out when net investment is not negative. One example is proved with interval arithmetic. Limits: deterministic dividends; the example needs very high returns.
   DOI: [10.5281/zenodo.25305697](https://doi.org/10.5281/zenodo.25305697)
 
+### Labor markets
+
+- **[The Fundamental-Surplus Bound with Stochastic Productivity: When It Holds State by State and When It Fails](https://github.com/tatashbar/fundamental-surplus-bound-stochastic-dmp)**
+  Across steady states of the search and matching model, the response of labor market tightness to productivity is limited by the fundamental surplus. When productivity moves at random, the same bound holds in every state under two conditions, on wages and on the process, and examples show that neither can simply be dropped. If productivity can fall below the value of home production the bound can fail, and a sharp replacement holds for the log-autoregression. Limits: exogenous separation and Nash bargaining in every period; no calibration.
+  DOI: [10.5281/zenodo.25306373](https://doi.org/10.5281/zenodo.25306373)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
