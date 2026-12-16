@@ -149,6 +149,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   A public statement can guarantee that some forecast in a panel exceeds another by a given margin without saying which one. How large can the margin be when any two personal priors differ by at most a factor L, and how many states does a model attaining it need? A finite convex test gives the largest margin and a bound on the number of states; for every n ≥ 22 the worst graph on n agents needs exactly 2n states, while a directed triangle can need twelve. For the complete graph with a common prior the value is due to Cichomski and Osękowski (2024). Limits: one binary event; the threshold 22 is not optimized; whether 4n states always suffice is open.
   DOI: [10.5281/zenodo.25265570](https://doi.org/10.5281/zenodo.25265570)
 
+- **[The Limits of Bayesian Representation: Discovery, prior regularity and the observation of opportunities](https://github.com/tatashbar/limits-of-bayesian-representation)**
+  A buyer declines projects because she has never conceived of a diagnostic that would help her. What must a fully aware Bayesian model assume to reproduce her decisions in n experiments with one prior and one signal structure? If every n − 1 experiments have an explanation with prior ratio at most K, all n have one with perceived accuracy reduced by at most (1 − t)(K − 1)/(n + K − 2), and the bound is attained. In a cycle of offers the distance from universal rejection has a closed form, also when an intermediary chooses whom to notify, and recording how often offers could arrive reveals a contradiction from two experiments instead of n ≥ 3. Limits: one class of Bayesian explanations is tested; unawareness is not identified and the Harsanyi framework is not refuted.
+  DOI: [10.5281/zenodo.25265788](https://doi.org/10.5281/zenodo.25265788)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
