@@ -43,6 +43,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Two agents divide indivisible goods with unequal budgets. The existence question is reduced to an overlap conjecture on neighbouring Pareto optimal splits, which is proved in several cases. With at most five goods an equilibrium exists at every budget ratio other than one (computer-assisted, exact certificates). Six natural shortcuts are shown to fail.
   DOI: [10.5281/zenodo.24884592](https://doi.org/10.5281/zenodo.24884592)
 
+- **[How Many Partitions Must We Observe? Estimating Shapley Payments with Externalities](https://github.com/tatashbar/partitions-shapley-payments-externalities)**
+  When a coalition's worth depends on how the outsiders are arranged, how many arrangements must be observed to divide a fixed surplus by the value of Macho-Stadler, Pérez-Castrillo and Wettstein? With entry that never lowers a coalition's worth, a deterministic procedure needs exponentially many observations in the number of players for a fixed small error, a randomized one only of order log n. If entry cannot lower worth whatever the outsiders do, the worths against single outsiders already determine the payments up to an error of order 1/n. Limits: observations are counted, not computing time; the ranges of the error are sufficient, not shown to be optimal.
+  DOI: [10.5281/zenodo.25263835](https://doi.org/10.5281/zenodo.25263835)
+
 ## Contract design and holdout
 
 - **[The Invisible Hand's Coordination Trap: Competition, Holdout, and the Economics of Initial Contract Design](https://github.com/tatashbar/invisible-hands-coordination-trap)**
