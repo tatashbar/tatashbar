@@ -75,6 +75,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When players dislike variance, tossing a coin between two equally good actions has a cost, and an exact equilibrium may not exist. How close can independent play come? For the evaluation E X - λ Var X and payoffs in [0,1], the worst case over all finite games is exactly λ³/64 for 0 ≤ λ ≤ 1, attained by a two-by-two game for each λ. With half the Gini mean difference as the penalty, the worst case is linear in λ, with coefficient 1/16 in the limit. Limits: worst cases on a fixed payoff scale; the Gini bound is not shown to be sharp at a fixed λ.
   DOI: [10.5281/zenodo.25262733](https://doi.org/10.5281/zenodo.25262733)
 
+- **[How far can approximate play depart from backward induction? Depth, player count and full continuation deviations](https://github.com/tatashbar/approximate-play-backward-induction)**
+  In a finite game of perfect information where every mover prefers the backward-induction action by a fixed margin, how likely can approximately subgame-perfect play be to leave the backward-induction path? With at least as many players as decisions the worst case is given exactly by a scalar recursion; with a fixed number of players it stays bounded at every depth, and its expansion to second order in the tolerance is given uniformly in the depth. Limits: binary actions and a uniform margin; the expansion is for small tolerances and for games without chance moves.
+  DOI: [10.5281/zenodo.25263879](https://doi.org/10.5281/zenodo.25263879)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
