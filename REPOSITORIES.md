@@ -25,6 +25,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Can one extra seat per hospital always restore stability in a matching market with couples? No: two hospitals and three couples already fail, and so do four hospitals whose couples have two options on disjoint hospital pairs, at every positive baseline. In the other direction, changing each quota by at most one, up or down, always suffices with at most four hospitals, so two extra seats per hospital are the sharp bound there. Limits: BIS stability; at most four hospitals, by an exact finite census; the general signed-unit question stays open.
   DOI: [10.5281/zenodo.25105015](https://doi.org/10.5281/zenodo.25105015)
 
+- **[How Much Coordination Can Finite Knowledge Guarantee? Sharp Bounds on Welfare under Common Belief](https://github.com/tatashbar/finite-knowledge-coordination)**
+  Two players can take a safe payoff or join a project that pays only if both join and the state is favorable. How much can they lose in the best equilibrium when they know the favorable event to depth k and hold it in common p-belief? The exact worst case is given. The known confidence levels that guarantee coordination are sharp at every finite depth; below them the full loss can persist when the safe payoff is at least one half, and a geometric bound holds when it is smaller. Limits: one payoff matrix, finite common-prior models, worst cases over information structures that may change with k.
+  DOI: [10.5281/zenodo.25263271](https://doi.org/10.5281/zenodo.25263271)
+
 ## Auctions and fair division
 
 - **[Bayesian auctions earn strictly more than dominant-strategy auctions for two bidders and two uniform items: a certified gap](https://github.com/tatashbar/bic-dsic-gap-two-bidders-two-uniform-items)**
