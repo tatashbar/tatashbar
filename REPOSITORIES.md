@@ -87,6 +87,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How many internal states must each player's strategy have to come close to a given payoff vector in a repeated game? For games with a common punishment equilibrium, N players, accuracy ε and a public signal with r values, the worst-case number per player is of order 1 + ln N/(r ε²). The lower bound comes from the need to coordinate and holds without incentives; the upper bound is attained by exact subgame-perfect equilibria. Limits: states are counted, not computing time; each player uses one machine; the lower bound is proved for very many players and growing action sets.
   DOI: [10.5281/zenodo.25264146](https://doi.org/10.5281/zenodo.25264146)
 
+- **[How Fast Can Pricing Algorithms Learn and Still Sustain High Prices? Learning rates, rival experiments and the punishment margin](https://github.com/tatashbar/learning-rates-sustained-prices)**
+  Two Q-learning algorithms set prices with one-period memory and sometimes try a random price. For a high price backed by a short sequence of punishment prices there is a sharp threshold for the learning rate: above it the algorithms almost surely do not settle on the price while single experiments go on, below it they stay on it from nearby tables with an explicit probability. For win-stay-lose-shift in the prisoner's dilemma the threshold quantity is due to Liu, Xu and Zhao (2026). Limits: two firms; nothing is shown about which price is reached, and the conditions do not explain the simulated profit gains of about 0.85.
+  DOI: [10.5281/zenodo.25294379](https://doi.org/10.5281/zenodo.25294379)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
