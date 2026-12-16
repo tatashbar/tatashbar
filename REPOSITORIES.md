@@ -261,6 +261,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   If one good's components have RRA at most p > 2 and all others at most q <= p/(p-1), with (1/q - 1/p)(q - 1)^(p/(p-2)) <= 1/p + 1/q - 1, the equilibrium is unique and regular for any number of goods (q up to 3 - sqrt 3 at p = 4), and no larger q works for all numbers of goods. Known before: the uniform bound 2, the pairwise frontier for two and three goods and its failure with four, and the constant as the symmetry coefficient of a Bregman divergence. Limits: frontier for a fixed number of goods open; four-good brackets only at p = 3 and 6.
   DOI: [10.5281/zenodo.25167256](https://doi.org/10.5281/zenodo.25167256)
 
+- **[Markups and the Uniqueness of Equilibrium in Production Networks](https://github.com/tatashbar/markups-uniqueness-production-networks)**
+  When is the equilibrium of a production network with CES technologies and markups unique? If the total variation of the elasticities of substitution along the supply chain is below the elasticity of the most upstream block, it is unique for every factor supply, every markup and every such network. The condition is sharp: beyond it some network has three equilibria, even with individual markups close to one, because markups accumulate along long chains. Limits: theory with given markups; no calibration.
+  DOI: [10.5281/zenodo.25306343](https://doi.org/10.5281/zenodo.25306343)
+
 ## Random assignment and combinatorial optimization
 
 - **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Selected Sizes, Long Rectangles, and the Square Assignment Cost](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
