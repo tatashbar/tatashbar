@@ -331,6 +331,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much of the insurance of state-indexed debt can a government get from a positive book of ordinary bonds of different maturities? A closed formula gives the loss of the best book for small fiscal news. On the estimated response of United States government purchases to military news, maturities up to 30 years recover 8.58 percent of the loss under bills. With protected payments and bounded public assets no maturity ceiling removes the loss.
   DOI: [10.5281/zenodo.24916923](https://doi.org/10.5281/zenodo.24916923)
 
+- **[Safe debt capacity when the pricing law can change](https://github.com/tatashbar/safe-debt-capacity-changing-law)**
+  How much debt can a government without taxes roll over for sure when it does not know the probability law with which investors price the debt, and that law may change at most K times? Under log utility, and when the frontier starts where debt builds up, K changes give the same capacity as a law that may change at every date exactly when K is at least L-1, where L counts the blocks of worst laws on one path of slow growth; the excess capacity falls geometrically in K. Limits: the starting condition is checked in the examples, not derived; the examples are constructed and their effects are small.
+  DOI: [10.5281/zenodo.25307239](https://doi.org/10.5281/zenodo.25307239)
+
 ### Fiscal theory of the price level
 
 - **[Selecting the Fiscal Theory in a Sticky-Price Game: Re-Anchoring, Off-Path Booms and the Price of Nominal Debt](https://github.com/tatashbar/fiscal-theory-sticky-price-game)**
@@ -394,10 +398,6 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[Capped Matching Probabilities and Multiple Equilibria in the Search and Matching Model](https://github.com/tatashbar/capped-matching-multiple-equilibria)**
   In discrete time the Cobb-Douglas matching function is often cut off so that its probabilities stay at or below one. The cut-off is not neutral: when vacancies are filled with certainty, one value of a job is consistent with many levels of hiring. The paper gives conditions under which every job-finding probability is an equilibrium outcome, conditions for uniqueness, and cycles in unemployment without shocks. Limits: theory with risk-neutral agents; the example is not a calibration.
   DOI: [10.5281/zenodo.25306559](https://doi.org/10.5281/zenodo.25306559)
-
-- **[Safe debt capacity when the pricing law can change](https://github.com/tatashbar/safe-debt-capacity-changing-law)**
-  How much debt can a government without taxes roll over for sure when it does not know the probability law with which investors price the debt, and that law may change at most K times? Under log utility, and when the frontier starts where debt builds up, K changes give the same capacity as a law that may change at every date exactly when K is at least L-1, where L counts the blocks of worst laws on one path of slow growth; the excess capacity falls geometrically in K. Limits: the starting condition is checked in the examples, not derived; the examples are constructed and their effects are small.
-  DOI: [10.5281/zenodo.25307239](https://doi.org/10.5281/zenodo.25307239)
 
 ### Monetary and fiscal interaction
 
