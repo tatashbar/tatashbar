@@ -339,6 +339,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How much debt can a government without taxes roll over for sure when it does not know the probability law with which investors price the debt, and that law may change at most K times? Under log utility, and when the frontier starts where debt builds up, K changes give the same capacity as a law that may change at every date exactly when K is at least L-1, where L counts the blocks of worst laws on one path of slow growth; the excess capacity falls geometrically in K. Limits: the starting condition is checked in the examples, not derived; the examples are constructed and their effects are small.
   DOI: [10.5281/zenodo.25307239](https://doi.org/10.5281/zenodo.25307239)
 
+- **[Sovereign default with persistent income and re-entry: a verified equilibrium and welfare by initial debt](https://github.com/tatashbar/sovereign-default-persistent-income-reentry)**
+  Uniqueness results for the Eaton-Gersovitz model of sovereign debt fix the value of default outside the equilibrium, or assume independent income shocks when re-entry is allowed. For an economy outside both cases, with three persistent income states and random re-entry, a computer-assisted proof gives an equilibrium for every parameter pair in a small box; it is the only one of its form. A larger default loss raises all debt limits and the value of every borrower with access and no debt, and lowers welfare for a borrower whose inherited debt puts it in default. Limits: one calibrated form with stylized default losses; equilibria of other forms are not excluded.
+  DOI: [10.5281/zenodo.25308427](https://doi.org/10.5281/zenodo.25308427)
+
 ### Fiscal theory of the price level
 
 - **[Selecting the Fiscal Theory in a Sticky-Price Game: Re-Anchoring, Off-Path Booms and the Price of Nominal Debt](https://github.com/tatashbar/fiscal-theory-sticky-price-game)**
