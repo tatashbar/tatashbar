@@ -145,6 +145,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Two players can take a safe payoff or join a project that pays only if both join and the state is favorable. How much can they lose in the best equilibrium when they know the favorable event to depth k and hold it in common p-belief? The exact worst case is given. The known confidence levels that guarantee coordination are sharp at every finite depth; below them the full loss can persist when the safe payoff is at least one half, and a geometric bound holds when it is smaller. Limits: one payoff matrix, finite common-prior models, worst cases over information structures that may change with k.
   DOI: [10.5281/zenodo.25263271](https://doi.org/10.5281/zenodo.25263271)
 
+- **[The Limits of Bayesian Agreement: Directed disagreement, heterogeneous priors, and the number of states](https://github.com/tatashbar/limits-of-bayesian-agreement)**
+  A public statement can guarantee that some forecast in a panel exceeds another by a given margin without saying which one. How large can the margin be when any two personal priors differ by at most a factor L, and how many states does a model attaining it need? A finite convex test gives the largest margin and a bound on the number of states; for every n ≥ 22 the worst graph on n agents needs exactly 2n states, while a directed triangle can need twelve. For the complete graph with a common prior the value is due to Cichomski and Osękowski (2024). Limits: one binary event; the threshold 22 is not optimized; whether 4n states always suffice is open.
+  DOI: [10.5281/zenodo.25265570](https://doi.org/10.5281/zenodo.25265570)
+
 ## Quitting games
 
 - **[A Finite Certificate for Exact-Equilibrium Nonexistence in Cyclic Quitting Games](https://github.com/tatashbar/quitting-games-nonexistence-certificate)**
