@@ -47,6 +47,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   When a coalition's worth depends on how the outsiders are arranged, how many arrangements must be observed to divide a fixed surplus by the value of Macho-Stadler, Pérez-Castrillo and Wettstein? With entry that never lowers a coalition's worth, a deterministic procedure needs exponentially many observations in the number of players for a fixed small error, a randomized one only of order log n. If entry cannot lower worth whatever the outsiders do, the worths against single outsiders already determine the payments up to an error of order 1/n. Limits: observations are counted, not computing time; the ranges of the error are sufficient, not shown to be optimal.
   DOI: [10.5281/zenodo.25263835](https://doi.org/10.5281/zenodo.25263835)
 
+- **[The Price of Consistency in Two-Player Bargaining: Proportional Gains, Surviving Agreements and the Choice of Scale](https://github.com/tatashbar/price-of-consistency-bargaining)**
+  The Nash solution keeps an agreement that survives when the feasible set shrinks, but it can give the two players very different fractions of their ideal gains. If the difference between these fractions is capped at f, the agreement must sometimes change; measured on the restricted scale the smallest possible worst change is exactly (1-2f)/3. With equal shares the worst change of the Kalai-Smorodinsky solution is computed in closed form for every scale, and at the cap 1/5 the best rule depends on the scale if every Nash agreement within the cap must be kept. Limits: two players; between these cases only bounds are given.
+  DOI: [10.5281/zenodo.25264183](https://doi.org/10.5281/zenodo.25264183)
+
 ## Contract design and holdout
 
 - **[The Invisible Hand's Coordination Trap: Competition, Holdout, and the Economics of Initial Contract Design](https://github.com/tatashbar/invisible-hands-coordination-trap)**
