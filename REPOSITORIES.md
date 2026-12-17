@@ -99,6 +99,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Two Q-learning algorithms set prices with one-period memory and sometimes try a random price. For a high price backed by a short sequence of punishment prices there is a sharp threshold for the learning rate: above it the algorithms almost surely do not settle on the price while single experiments go on, below it, when no experiment of the rival leaves a firm better off than the plan, they stay on it from nearby tables with a probability bounded explicitly from below. For win-stay-lose-shift in the prisoner's dilemma the threshold quantity is due to Liu, Xu and Zhao (2026). Limits: two firms; nothing is shown about which price is reached, and the conditions do not explain the simulated profit gains of about 0.85.
   DOI: [10.5281/zenodo.25294379](https://doi.org/10.5281/zenodo.25294379)
 
+- **[The Typical Number of Nash Equilibria in Gaussian Bimatrix Games](https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games)**
+  How many Nash equilibria does a typical n x n game with independent Gaussian payoffs have? The mean number grows like e^{0.2816n}, but the typical number is smaller: (1/n) log N_n converges to a constant in (0.27724911574, 0.27724911592), as Berg's replica computation predicted, and a uniformly chosen equilibrium uses about 30.35% of the actions. The argument fixes two projections of each payoff matrix, transfers high-probability events back to the ordinary game, and counts exact equilibria; the scalar root, the pair inequalities and the four-variable upper bound are checked by interval programs. Limits: Gaussian payoffs only; a proposed computer-assisted proof, not machine-checked in full and not yet peer reviewed.
+  DOI: [10.5281/zenodo.25341317](https://doi.org/10.5281/zenodo.25341317)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
