@@ -364,7 +364,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 ### Monetary policy, learning and growth
 
 - **[Stagnation Traps under Adaptive Learning: When a Held Rate Hike Costs Growth for Good](https://github.com/tatashbar/stagnation-traps-adaptive-learning)**
-  Can a temporary monetary tightening lower growth for good? In the Keynesian growth model of Benigno and Fornaro, households and firms that learn from experience do not stay in the baseline stagnation trap: it is a tipping point between recovery and a collapse of expectations. A central bank that holds the rate above neutral makes full employment unstable for as long as it holds. In the computed examples a hike of a few tenths of a point held for 12 to 16 periods sends the economy to a trap at the zero lower bound; these examples need a neutral nominal rate of 6 to 8 percent.
+  Can a temporary monetary tightening lower growth for good? In the Keynesian growth model of Benigno and Fornaro, households and firms that learn from experience do not stay in the baseline stagnation trap: it is a tipping point between recovery and a collapse of expectations. A central bank that holds the rate above neutral makes full employment unstable for as long as it holds. In the computed examples a hike of a few tenths of a point held for 12 to 16 periods sends the economy to a trap at the zero lower bound; these examples need a neutral nominal rate of 6 to 8 percent. When households also value wealth itself, a no-growth trap that can be learned sits next to a learnable full employment, also in the baseline setting (version 1.2).
   DOI: [10.5281/zenodo.24964315](https://doi.org/10.5281/zenodo.24964315)
 
 ### Monetary policy and behavioral expectations
