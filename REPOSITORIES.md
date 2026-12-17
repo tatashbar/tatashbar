@@ -411,6 +411,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   In discrete time the Cobb-Douglas matching function is often cut off so that its probabilities stay at or below one. The cut-off is not neutral: when vacancies are filled with certainty, one value of a job is consistent with many levels of hiring. The paper gives conditions under which every job-finding probability is an equilibrium outcome, conditions for uniqueness, and cycles in unemployment without shocks. Limits: theory with risk-neutral agents; the example is not a calibration.
   DOI: [10.5281/zenodo.25306559](https://doi.org/10.5281/zenodo.25306559)
 
+- **[How Fast Should Tasks Be Automated? Wages in the Long Run and over Finite Horizons with Optimal Saving](https://github.com/tatashbar/automation-speed-wages-optimal-saving)**
+  In the task model of Korinek and Suh (2024), one constant speed of automation gives the highest long-run growth of wages. The paper shows that this ranking survives when households save optimally, that for low risk aversion no path of automation lifts wages above a ceiling that grows at a fixed rate, and that speeds approaching the best constant one from above do better in the long run. In two computed examples the best constant speed for a worker is well below the long-run one over ten years and slightly above it over fifty. Limits: the finite-horizon results are computed, not proved, and the examples are not calibrations.
+  DOI: [10.5281/zenodo.25310780](https://doi.org/10.5281/zenodo.25310780)
+
 ### Monetary and fiscal interaction
 
 - **[Unpleasant Arithmetic as a War of Attrition: When Does a Tighter Mandate Raise Expected Inflation?](https://github.com/tatashbar/unpleasant-arithmetic-war-of-attrition)**
