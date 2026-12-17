@@ -33,6 +33,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How many stable matchings can a marriage market have if some man and some woman are partners in no stable matching? For eight men and eight women a computer-assisted proof gives exactly 248, against 268 without this restriction; the only counts above 248 are 250, 254 and 268. At every power of two, changing one preference list of the Irving-Leather profile so that a pair is missing costs at least D_n, the product of the counts at smaller powers of two, and this is attained. Every market with n men and n women has fewer than 2.586559^n stable matchings, and at most 476,139 at n = 16 (computer-assisted). Work in progress. Limits: the maximum with a missing pair is a conjecture beyond order eight, and the gap at order sixteen between 190,112 and 476,139 is wide.
   DOI: [10.5281/zenodo.25308639](https://doi.org/10.5281/zenodo.25308639)
 
+- **[Stable Partners and the Growth of Stable Matching Counts](https://github.com/tatashbar/stable-partners-growth-stable-matching-counts)**
+  How many stable pairs does a marriage market need to keep the maximum exponential growth rate of its stable matchings? A budget of B_n stable pairs suffices exactly when B_n/n tends to infinity. At fixed preferences, the stable matchings can be partitioned into intervals in which every person has at most D partners, and the logarithm of the number of intervals needed has order n log(D+1)/D. Every fixed cap on stable partners, even on one side only, lowers the growth rate, and each step up in the cap raises it. Limits: the unrestricted growth rate itself is not determined, and exact rates are known for caps one to four only. Companion to The Cost of a Missing Stable Pair.
+  DOI: [10.5281/zenodo.25332119](https://doi.org/10.5281/zenodo.25332119)
+
 ## Auctions and fair division
 
 - **[Bayesian auctions earn strictly more than dominant-strategy auctions for two bidders and two uniform items: a certified gap](https://github.com/tatashbar/bic-dsic-gap-two-bidders-two-uniform-items)**
