@@ -299,6 +299,14 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 
 ## Series: The Limits of Economic Policy
 
+- **I. [The Limits of Economic Reform: Political Implementability, Private Information, and Credible Compensation](https://github.com/tatashbar/limits-of-economic-reform)**
+  If voters know their own losses, can a government able to compensate losers still pass a reform? With payments limited by what later governments will honor, a linear test decides what can be implemented. For binary losses with a common gap, a common test and vetoes, a recursion gives the exact worst-case share of gains lost, with an independent worst prior; one growing economy has a sharp threshold in how often inflated claims pass. Earlier work showed agreement can fail; results hold in a selected equilibrium. Version 1.0. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25374272](https://doi.org/10.5281/zenodo.25374272)
+
+- **II. [The Limits of Rational Expectations: Belief Misspecification, Equilibrium Robustness, and Welfare](https://github.com/tatashbar/limits-of-rational-expectations)**
+  How far can small errors in agents' conditional probabilities move an economy's equilibria? For games in which agents aim at targets set by peers' actions, with a per-type total-variation cap on beliefs, the text gives the exact worst case over the class (with equal stakes and peer response γ < 1 it is e/(1-γ+γe)), an if-and-only-if test for uniform robustness in growing networks, and exact welfare and regret bounds. Robustness of equilibria to small belief changes and small-gain bounds were known; these are class worst cases. Version 1.0. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25374124](https://doi.org/10.5281/zenodo.25374124)
+
 - **III. [The Limits of Policy Counterfactuals: Partial Identification, Strategic Interaction, and Optimal Experimentation](https://github.com/tatashbar/limits-of-policy-counterfactuals)**
   How far can the forecast of an untried policy miss when spillovers are only partly known? For capacity games with strategic complements, exact data on tried policies and known bounds on cost slopes, changes in returns and spillover increments: an exact linear-programming test when the bounds are piecewise linear, a sharp worst-case width over all histories that depends on whether a spillover is audited, and the cheapest pilots and audits for a tolerance. Finite tests are known; the regret values are Manski's. Version 1.0. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25372833](https://doi.org/10.5281/zenodo.25372833)
