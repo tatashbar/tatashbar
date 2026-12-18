@@ -297,6 +297,12 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   For the cheapest k-edge matching in an m by n matrix of independent exponential costs, Wästlund (arXiv:2602.07563) observed that the cumulants divided by p! appeared log-concave. The opposite strict inequality holds at every order: for k = 1, 2, 3, 7, 8 and 9 for every m and n, and for every k of 2 or more when the longer side is at least 10^6 k^5, also for the tilted laws (and, with constants that are not given numerically, at least C(M) k when the shorter side is at most M k, or C k log(k+1) for every shape). The 2 x 2 case already gives -97/3072 at order two. The proof is analytic for k at most 2 and for the long rectangles, and computer-assisted for k = 3, 7, 8 and 9. For the n by n perfect matching, the p-th cumulant times n^(p-1) has a limit with a rate for every fixed p; the third limit is the constant 3.5787... that Wästlund predicted, and the fourth, 10.8278..., has a closed form in zeta values (computer-assisted). The standardized cost has Edgeworth expansions of every fixed order, with constants that are not explicit; its normal limit was known before. On large squares the inequality is shown only for orders 2 to 5, without an explicit size, by a computer-assisted enclosure. Shorter rectangles for the other sizes are not treated, and the numbered conjectures of that work are not refuted.
   DOI: [10.5281/zenodo.25248767](https://doi.org/10.5281/zenodo.25248767)
 
+## Series: The Limits of Economic Policy
+
+- **III. [The Limits of Policy Counterfactuals: Partial Identification, Strategic Interaction, and Optimal Experimentation](https://github.com/tatashbar/limits-of-policy-counterfactuals)**
+  How far can the forecast of an untried policy miss when spillovers are only partly known? For capacity games with strategic complements, exact data on tried policies and known bounds on cost slopes, changes in returns and spillover increments: an exact linear-programming test when the bounds are piecewise linear, a sharp worst-case width over all histories that depends on whether a spillover is audited, and the cheapest pilots and audits for a tolerance. Finite tests are known; the regret values are Manski's. Version 1.0. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25372833](https://doi.org/10.5281/zenodo.25372833)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
