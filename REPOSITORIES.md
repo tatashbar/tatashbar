@@ -103,6 +103,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   How many Nash equilibria does a typical n x n game with independent Gaussian payoffs have? The mean number grows like e^{0.2816n}, but the typical number is smaller: (1/n) log N_n converges to a constant in (0.27724911574, 0.27724911592), as Berg's replica computation predicted, and a uniformly chosen equilibrium uses about 30.35% of the actions. The argument fixes two projections of each payoff matrix, transfers high-probability events back to the ordinary game, and counts exact equilibria; the scalar root, the pair inequalities and the four-variable upper bound are checked by interval programs. Limits: Gaussian payoffs only; the computer-assisted steps are interval computations, not formal proofs, and the proof is not machine-checked in full; not yet peer reviewed.
   DOI: [10.5281/zenodo.25341317](https://doi.org/10.5281/zenodo.25341317)
 
+- **[Finite-Variance Universality for the Typical Number of Nash Equilibria](https://github.com/tatashbar/finite-variance-universality-nash-equilibria)**
+  Does the typical number of Nash equilibria of an n x n game depend on the payoff law beyond its first two moments? For independent payoffs from any absolutely continuous law of mean zero and variance one, (1/n) log N_n is compared on both sides with a smoothed integral, using only a second moment. Given the Gaussian results and a computer-assisted inequality, it converges to the Gaussian constant 0.27724911..., and a uniformly chosen equilibrium uses about 30.35% of the actions. Limits: no rate; not yet peer reviewed.
+  DOI: [10.5281/zenodo.25362771](https://doi.org/10.5281/zenodo.25362771)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
