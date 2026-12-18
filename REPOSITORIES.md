@@ -107,6 +107,10 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   Does the typical number of Nash equilibria of an n x n game depend on the payoff law beyond its first two moments? For independent payoffs from any absolutely continuous law of mean zero and variance one, (1/n) log N_n is compared on both sides with a smoothed integral, using only a second moment. Given the Gaussian results and a computer-assisted inequality, it converges to the Gaussian constant 0.27724911..., and a uniformly chosen equilibrium uses about 30.35% of the actions. Limits: no rate; not yet peer reviewed.
   DOI: [10.5281/zenodo.25362771](https://doi.org/10.5281/zenodo.25362771)
 
+- **[Payoff Correlation and the Typical Number of Nash Equilibria](https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria)**
+  How does the number of Nash equilibria of a large random game change when the payoffs are correlated, from zero sum (r = -1) to identical interests (r = 1)? For Gaussian payoffs the mean exponent is proved on [-1,1], and for every r > -1 the typical count grows exponentially but strictly below the mean; near zero sum, with eta = 1 + r small, its exponent is eta/2 - eta^2/4 + O(eta^3). Near r = 0, given computer-assisted results of the Gaussian text, the typical rate exists with slope 0.12867234. Limits: Gaussian payoffs; the local rate is conditional; not yet peer reviewed.
+  DOI: [10.5281/zenodo.25363143](https://doi.org/10.5281/zenodo.25363143)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
