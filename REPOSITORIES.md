@@ -110,6 +110,9 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[Payoff Correlation and the Typical Number of Nash Equilibria](https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria)**
   How does the number of Nash equilibria of a large random game change when the payoffs are correlated, from zero sum (r = -1) to identical interests (r = 1)? For Gaussian payoffs the mean exponent is proved on [-1,1], and for every r > -1 the typical count grows exponentially but strictly below the mean; for |r| < 1 it concentrates. Near zero sum, with eps = 1 + r small, the typical exponent is eps/2 - eps^2/4 + (29/48 - pi/4) eps^3 + O(eps^4). At identical payoffs it is at most .3608 (computer assisted). Not yet peer reviewed.
   DOI: [10.5281/zenodo.25363143](https://doi.org/10.5281/zenodo.25363143)
+- **[Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range](https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games)**
+  How much does the number of Nash equilibria of a random n x n game vary from game to game when the two payoffs in each cell are Gaussian with any correlation r, from zero sum to identical payoffs? The normalized log count concentrates around its mean uniformly on the closed interval [-1,1]: an exponential upper tail, a stretched exponential lower tail, almost sure concentration along every deterministic sequence of correlations, and means that are equicontinuous up to both endpoints. Limits: the means are not shown to converge. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25365353](https://doi.org/10.5281/zenodo.25365353)
 
 ## Information design and coordination
 
