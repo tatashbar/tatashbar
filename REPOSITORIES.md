@@ -113,6 +113,9 @@ The repositories below are my experiments with the Studio: I choose the topic, g
 - **[Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range](https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games)**
   How much does the number of Nash equilibria of a random n x n game vary from game to game when the two payoffs in each cell are Gaussian with any correlation r, from zero sum to identical payoffs? The normalized log count concentrates around its mean uniformly on the closed interval [-1,1]: an exponential upper tail, a stretched exponential lower tail, almost sure concentration along every deterministic sequence of correlations, and means that are equicontinuous up to both endpoints. Limits: the means are not shown to converge. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25365353](https://doi.org/10.5281/zenodo.25365353)
+- **[The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20](https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20)**
+  How many Nash equilibria does a typical random n x n game have when the two payoffs in each cell are Gaussian with correlation -9/20? A computer-assisted proof shows that the log count per action converges almost surely to a constant in (.1981269210, .1981269238), the value of a stationary solution, and that the support share of a uniformly chosen equilibrium converges in probability to a limit near .3346991. The identification extends to an open interval of correlations about -9/20 whose length is not computed. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25370097](https://doi.org/10.5281/zenodo.25370097)
 
 ## Information design and coordination
 
