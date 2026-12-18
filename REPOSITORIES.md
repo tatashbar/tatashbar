@@ -108,7 +108,7 @@ The repositories below are my experiments with the Studio: I choose the topic, g
   DOI: [10.5281/zenodo.25362771](https://doi.org/10.5281/zenodo.25362771)
 
 - **[Payoff Correlation and the Typical Number of Nash Equilibria](https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria)**
-  How does the number of Nash equilibria of a large random game change when the payoffs are correlated, from zero sum (r = -1) to identical interests (r = 1)? For Gaussian payoffs the mean exponent is proved on [-1,1], and for every r > -1 the typical count grows exponentially but strictly below the mean; near zero sum, with eta = 1 + r small, its exponent is eta/2 - eta^2/4 + O(eta^3). Near r = 0, given computer-assisted results of the Gaussian text, the typical rate exists with slope 0.12867234. Limits: Gaussian payoffs; the local rate is conditional; not yet peer reviewed.
+  How does the number of Nash equilibria of a large random game change when the payoffs are correlated, from zero sum (r = -1) to identical interests (r = 1)? For Gaussian payoffs the mean exponent is proved on [-1,1], and for every r > -1 the typical count grows exponentially but strictly below the mean; for |r| < 1 it concentrates. Near zero sum, with eps = 1 + r small, the typical exponent is eps/2 - eps^2/4 + (29/48 - pi/4) eps^3 + O(eps^4). At identical payoffs it is at most .3608 (computer assisted). Not yet peer reviewed.
   DOI: [10.5281/zenodo.25363143](https://doi.org/10.5281/zenodo.25363143)
 
 ## Information design and coordination
