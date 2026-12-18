@@ -117,6 +117,10 @@
   How many Nash equilibria does a typical random n x n game have when the two payoffs in each cell are Gaussian with correlation -9/20? A computer-assisted proof shows that the log count per action converges almost surely to a constant in (.1981269210, .1981269238), the value of a stationary solution, and that the support share of a uniformly chosen equilibrium converges in probability to a limit near .3346991. The identification extends to an open interval of correlations about -9/20 whose length is not computed. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25370097](https://doi.org/10.5281/zenodo.25370097)
 
+- **[The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games](https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games)**
+  Does the log number of Nash equilibria per action of a random n x n game with Gaussian payoffs of correlation r converge for every r? It stays open; this text proves conditions that any failure must satisfy. A failure gives a gap on an open interval of correlations and passes to a fixed block repeated many times. There, at almost every probe of the kinds studied, it forces an interval of critical values, a stationary path with a jump of nonzero area and a unit eigenvalue of a response matrix. No statement is computer assisted. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25400153](https://doi.org/10.5281/zenodo.25400153)
+
 ## Information design and coordination
 
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
