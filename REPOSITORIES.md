@@ -308,7 +308,7 @@
   DOI: [10.5281/zenodo.25374272](https://doi.org/10.5281/zenodo.25374272)
 
 - **II. [The Limits of Rational Expectations: Belief Misspecification, Equilibrium Robustness, Learning, and Welfare](https://github.com/tatashbar/limits-of-rational-expectations)**
-  How far can small belief errors move an economy? For games where agents aim at peer-set targets, the exact worst case over the class (e/(1-γ+γe) for equal stakes and peer response γ < 1), also for constrained choices and shared models, with welfare bounds. When investment in a worthless project buys information, the stock built before learning leaves a worst expected long-run price gap tending to 1-1/e; cost sharing makes it of order e for linear tests. Equilibrium robustness was known; these are class worst cases. Version 2.0. Not yet peer reviewed.
+  How far can small belief errors move an economy? For games where agents aim at peer-set targets, the exact worst case over the class (e/(1-γ+γe) for equal stakes and peer response γ < 1), also for constrained choices and shared models, with welfare bounds. When investment in a worthless project buys information, the stock built before learning leaves a worst expected long-run price gap tending to 1-1/e; cost sharing makes it of order e for linear tests. Equilibrium robustness was known; these are class worst cases. Version 2.1. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25374124](https://doi.org/10.5281/zenodo.25374124)
 
 - **III. [The Limits of Policy Counterfactuals: Partial Identification, Strategic Interaction, and Optimal Experimentation](https://github.com/tatashbar/limits-of-policy-counterfactuals)**
