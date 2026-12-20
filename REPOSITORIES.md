@@ -124,6 +124,9 @@
 - **[The Dimension Limit for the Number of Nash Equilibria in Gaussian Bimatrix Games](https://github.com/tatashbar/dimension-limit-nash-equilibria-gaussian-games)**
   Does the log number of Nash equilibria per action of a random n x n game with Gaussian payoffs of correlation r converge for every r? It stays open; this text proves conditions that any failure must satisfy. A failure gives a gap on an open interval of correlations and passes to a fixed block repeated many times. There, at almost every probe of the kinds studied, it forces an interval of critical values, a stationary path with a jump of nonzero area and a unit eigenvalue of a response matrix. No statement is computer assisted. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25400153](https://doi.org/10.5281/zenodo.25400153)
+- **[Beyond 0.19, Toward 0.18: Polynomial-Time Approximation of Bimatrix Nash Equilibria](https://github.com/tatashbar/beyond-019-toward-018-bimatrix-nash-approximation)**
+  A deterministic polynomial-time algorithm finds an additive 0.18825-approximate Nash equilibrium of any rational bimatrix game with payoffs in [0,1]. It extends the security test and repair of Cogentic and the tests, nested windows and averaging argument of Wu and Peng. The proof is computer-assisted: a rational certificate of 83 intervals, checked by exact programs. The time bound is theoretical, with astronomically large constants. The 0.18 guarantee stays open. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25448540](https://doi.org/10.5281/zenodo.25448540)
 
 ## Information design and coordination
 
