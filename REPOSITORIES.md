@@ -39,6 +39,10 @@
 
 ## Auctions and fair division
 
+- **[A Revenue-Optimal DSIC Auction for Two Bidders and Two Items with Independent Uniform Values: An Exact Limit Construction and Certified Revenue Bounds](https://github.com/tatashbar/revenue-optimal-dsic-auction-two-bidders-two-items)**
+  For two bidders and two uniform goods, an optimal dominant-strategy auction exists and is the limit of finite linear programs. A three-price menu earns over 0.876976483; no such auction earns over 0.877918038. No closed form is known.
+  DOI: [10.5281/zenodo.25440374](https://doi.org/10.5281/zenodo.25440374)
+
 - **[Bayesian auctions earn strictly more than dominant-strategy auctions for two bidders and two uniform items: a certified gap](https://github.com/tatashbar/bic-dsic-gap-two-bidders-two-uniform-items)**
   For two additive bidders and two independent uniform items, the optimal Bayesian revenue lies between 0.893600608274 and 0.893926593180, at least 0.009124 above the best dominant-strategy auction. The note cites an earlier certification of the separation by J. Butler and says what it adds.
   DOI: [10.5281/zenodo.24637319](https://doi.org/10.5281/zenodo.24637319)
