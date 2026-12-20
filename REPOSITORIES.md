@@ -331,6 +331,10 @@
   How much surplus can a seller of several goods deliver when buyers send only a few messages and payments are capped? Under stated conditions: an if-and-only-if efficiency threshold for binary values with full support, a joint frontier when each buyer wants one good, the least penalty keeping it credible, the exact value of the first extra ranking message with at least as many goods as buyers, and a finite program for every alphabet with two uniform buyers. Few-bid and budgeted auctions were known. Version 1.0. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25400054](https://doi.org/10.5281/zenodo.25400054)
 
+- **VIII. [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment)**
+  When do accuracy and uptake of AI advice show that policy improved? In a transfer reform with votes, delivery and a substitute payment: sharp bounds on offer effects, an exact condition for audits to sign welfare, and minimax-regret pilots as finite games. Exact synthetic examples show that a more accurate public assessment, or rewarding approval, can lower welfare, and that a joint AI and human office gains little. Builds on partial identification and minimax regret. Version 1.0. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25435012](https://doi.org/10.5281/zenodo.25435012)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
