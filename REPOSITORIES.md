@@ -332,7 +332,7 @@
   DOI: [10.5281/zenodo.25400054](https://doi.org/10.5281/zenodo.25400054)
 
 - **VIII. [The Limits of AI and the Value of Human Judgment in Economic Policy](https://github.com/tatashbar/limits-of-ai-and-the-value-of-human-judgment)**
-  When do accuracy and uptake of AI advice show that policy improved? In a transfer reform with votes, delivery and a substitute payment: sharp bounds on offer effects, an exact condition for audits to sign welfare, and minimax-regret pilots as finite games. Exact synthetic examples show that a more accurate public assessment, or rewarding approval, can lower welfare, and that a joint AI and human office gains little. Builds on partial identification and minimax regret. Version 1.0. Not yet peer reviewed.
+  An AI system recommends the better policy in 75 of 100 cases; governments follow it in 50. Has welfare improved? The same figures fit both gains and losses. In a synthetic transfer reform with votes and a substitute payment: more political acceptance can lower the value of a pilot, a more accurate public assessment can worsen outcomes, joint AI and human review need not beat the better one, and rewarding approval can lose the welfare optimum. Human judgment can help when field inquiry finds a cause the records miss. Version 1.0. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25435012](https://doi.org/10.5281/zenodo.25435012)
 
 ## Macroeconomics and econometrics
