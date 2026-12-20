@@ -126,7 +126,7 @@
   DOI: [10.5281/zenodo.25400153](https://doi.org/10.5281/zenodo.25400153)
 
 - **[Beyond 0.19, Toward 0.18: Polynomial-Time Approximation of Bimatrix Nash Equilibria](https://github.com/tatashbar/beyond-019-toward-018-bimatrix-nash-approximation)**
-  A deterministic polynomial-time algorithm finds an additive 0.18825-approximate Nash equilibrium of any rational bimatrix game with payoffs in [0,1]. It extends the security test and repair of Cogentic and the tests, nested windows and averaging argument of Wu and Peng. The proof is computer-assisted: a rational certificate of 83 intervals, checked by exact programs. The time bound is theoretical, with astronomically large constants. The 0.18 guarantee stays open. Not yet peer reviewed.
+  A deterministic polynomial-time algorithm finds an additive 0.18630-approximate Nash equilibrium of any rational bimatrix game with payoffs in [0,1]. It extends the security test and repair of Cogentic and the tests, nested windows and averaging argument of Wu and Peng. The proof is computer-assisted: a rational certificate of 128 bands, checked by two exact programs. The time bound is theoretical, with astronomically large constants. The 0.18 guarantee stays open. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25448540](https://doi.org/10.5281/zenodo.25448540)
 
 ## Information design and coordination
