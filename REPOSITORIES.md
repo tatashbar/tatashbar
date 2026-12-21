@@ -373,6 +373,10 @@
 
 ### Heterogeneous agents
 
+- **[Same capital, different saving: believed to 0.003%, proved to 0.1%](https://github.com/tatashbar/same-capital-different-saving-krusell-smith)**
+  Krusell and Smith report that a forecast of next quarter's capital from current capital and the regime is accurate to about 0.003% in their simulations. What can be proved, for every stationary equilibrium of the benchmark? An equilibrium exists. No log-linear rule with slopes near the reported ones is exact. A reference log-linear rule errs by more than 3.48 and at most 1,424 parts per million, and an explicit rule in capital and the regime by at most 995 (0.1%). Uniqueness is not proved. Computer-assisted; ongoing work.
+  DOI: [10.5281/zenodo.25507093](https://doi.org/10.5281/zenodo.25507093)
+
 - **[Wealth dispersion and aggregate saving in two- and three-period Krusell-Smith economies: certified examples](https://github.com/tatashbar/krusell-smith-finite-horizon-certified-examples)**
   A certified companion to the two-period laboratory of Krusell and Smith (2006), with aggregate and unemployment risk in the last period and with a third period. Rigorous bounds on how much the wealth distribution matters beyond its mean in these small economies. The qualitative point is not new.
   DOI: [10.5281/zenodo.24792950](https://doi.org/10.5281/zenodo.24792950)
