@@ -39,6 +39,10 @@
 
 ## Auctions and fair division
 
+- **[A General Theory of Optimal Multi-Item Auctions: Virtual Values, Dominant Strategies, and Revenue Maximization with Arbitrarily Many Bidders and Goods](https://github.com/tatashbar/general-theory-optimal-multi-item-auctions)**
+  For any finite numbers of additive bidders and of goods with independent uniform values, a dominant-strategy auction is constructed and proved optimal, with a finite stopping rule for revenue, an attained dual, a common exclusion region and a finite test for a gain from lotteries. For two bidders and two goods the optimal revenue lies strictly between 0.87697798291547 and 0.87791789145341 (exact computation). Limits: uniform values only; the rule is defined by limits; whether lotteries are needed in the continuous two-good case is open.
+  DOI: [10.5281/zenodo.25513089](https://doi.org/10.5281/zenodo.25513089)
+
 - **[A Revenue-Optimal DSIC Auction for Two Bidders and Two Items with Independent Uniform Values: An Exact Limit Construction and Certified Revenue Bounds](https://github.com/tatashbar/revenue-optimal-dsic-auction-two-bidders-two-items)**
   For two bidders and two uniform goods, an optimal dominant-strategy auction exists and is the limit of finite linear programs. A three-price menu earns over 0.876976483; no such auction earns over 0.877918038. Every optimal auction that treats the two bidders alike must use lotteries (computer-assisted proof); whether a deterministic auction that treats them differently can be optimal is open. The best revenue over deterministic auctions is attained. No closed form is known.
   DOI: [10.5281/zenodo.25440374](https://doi.org/10.5281/zenodo.25440374)
