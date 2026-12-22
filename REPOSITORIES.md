@@ -135,6 +135,10 @@
 
 ## Information design and coordination
 
+- **[The Limits of Nash Equilibrium: Stable Prediction, Sharp Thresholds, and Public Signals](https://github.com/tatashbar/limits-of-nash-equilibrium)**
+  Can one rule forecast Nash play stably as payoffs move? On 2 by k games only if regret above 1/8 is allowed; exact cutoffs for even binary populations. Public draws remove the cost; the text counts the draws needed. With a family of games as input, some questions are undecidable. Open: odd populations. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25531531](https://doi.org/10.5281/zenodo.25531531)
+
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
   How many private messages make the smallest equilibrium of a supermodular game reproduce a target law within eps? With a dominance state, C/eps per player suffice for every target in the closure; an exact frontier in a three-state game shows the rate cannot be improved. Limits: binary actions; lower bound for one game family and the full law.
   DOI: [10.5281/zenodo.25105024](https://doi.org/10.5281/zenodo.25105024)
