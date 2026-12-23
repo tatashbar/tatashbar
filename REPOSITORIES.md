@@ -143,6 +143,10 @@
   Can one rule forecast Nash play stably as payoffs move? On 2 by k games only if regret above 1/8 is allowed; exact cutoffs for even binary populations. Public draws remove the cost; the text counts the draws needed. With a family of games as input, some questions are undecidable. Open: odd populations. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25531531](https://doi.org/10.5281/zenodo.25531531)
 
+- **[How many private messages does coordination require? Finite Signal Structures, Sharp Alphabet Bounds, and Decidability](https://github.com/tatashbar/how-many-private-messages-coordination)**
+  How many private messages per player bring the smallest equilibrium of a finite supermodular game within ε of a target law? With rational data C/ε suffice for every law in the closure, with no dominance state assumed, and an exact error formula for one target shows that this rate is sharp. Polynomial-time tests tell exact, bounded and unbounded cases apart. Brings together two earlier texts, listed below. Limits: binary actions; lower bound for one target in one game. Not yet peer reviewed.
+  DOI: [10.5281/zenodo.25579458](https://doi.org/10.5281/zenodo.25579458)
+
 - **[How Many Private Messages Does Coordination Require? A Sharp Rate for Implementation in the Smallest Equilibrium](https://github.com/tatashbar/private-messages-coordination-sharp-rate)**
   How many private messages make the smallest equilibrium of a supermodular game reproduce a target law within eps? With a dominance state, C/eps per player suffice for every target in the closure; an exact frontier in a three-state game shows the rate cannot be improved. Limits: binary actions; lower bound for one game family and the full law.
   DOI: [10.5281/zenodo.25105024](https://doi.org/10.5281/zenodo.25105024)
