@@ -363,6 +363,10 @@
   Two economies with the same exact record but opposite rate gaps, output gaps, debt limits and best policies; exact small responses that do not fix the best large policy; a minimax-regret lottery; noisy trials. Limits: constructed economies with chosen numbers, no estimates.
   DOI: [10.5281/zenodo.25574584](https://doi.org/10.5281/zenodo.25574584)
 
+- **X. [The Distributional Foundations and Limits of Macroeconomic Policy: Household Heterogeneity, Wealth–Earnings Dependence, and Optimal Monetary and Fiscal Policy](https://github.com/tatashbar/distributional-foundations-and-limits-of-macroeconomic-policy)**
+  Same separate distributions of earnings and claims, opposite best policies when only the owners of the claims change; complete household histories that do not fix the best large policy; equal moments, different spending. Limits: constructed economies with chosen numbers, no estimates.
+  DOI: [10.5281/zenodo.25574816](https://doi.org/10.5281/zenodo.25574816)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
