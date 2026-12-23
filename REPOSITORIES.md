@@ -40,7 +40,7 @@
 ## Auctions and fair division
 
 - **[A General Theory of Optimal Multi-Item Auctions: Virtual Values and Dominant Strategies for Any Number of Additive or Unit-Demand Bidders with General Value Densities](https://github.com/tatashbar/general-theory-optimal-multi-item-auctions)**
-  An optimal dominant-strategy auction for any numbers of additive or unit-demand bidders and goods, and conditions on a deterministic optimum for two bidders and two uniform goods. Limits: implicit rule; no atoms or unbounded supports.
+  An optimal dominant-strategy auction for any numbers of additive or unit-demand bidders and goods; conditions on a deterministic optimum for two bidders and two uniform goods; and a smooth one-good law for which no program computes an optimal auction at all rational bids. Limits: implicit rule; no atoms or unbounded supports.
   DOI: [10.5281/zenodo.25513089](https://doi.org/10.5281/zenodo.25513089)
 
 - **[A Revenue-Optimal DSIC Auction for Two Bidders and Two Items with Independent Uniform Values: An Exact Limit Construction and Certified Revenue Bounds](https://github.com/tatashbar/revenue-optimal-dsic-auction-two-bidders-two-items)**
