@@ -367,6 +367,10 @@
   Same separate distributions of earnings and claims, opposite best policies when only the owners of the claims change; complete household histories that do not fix the best large policy; equal moments, different spending. Limits: constructed economies with chosen numbers, no estimates.
   DOI: [10.5281/zenodo.25574816](https://doi.org/10.5281/zenodo.25574816)
 
+- **XI. [The Limits of Monetary Diagnosis: When the Gaps Are Unknown but the Policy Is Clear. Natural Interest Rates, Potential Output, and Fiscal Capacity under Debt-Service Feedback](https://github.com/tatashbar/limits-of-monetary-diagnosis)**
+  Two constructed economies with the same data but opposite signs of the rate gap and the output gap, and different capacity to finance a debt-funded transfer. The data still sign the welfare effect of a small surprise rate change when price adjustment carries no welfare weight, and in the example the same easing is best for every admitted curvature below a critical weight. Limits: chosen numbers, nearly full pass-through of debt service into taxes, and debt bounds on a declared range.
+  DOI: [10.5281/zenodo.25577768](https://doi.org/10.5281/zenodo.25577768)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
