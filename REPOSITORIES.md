@@ -359,6 +359,10 @@
   An AI system recommends the better policy in 75 of 100 cases; governments follow it in 50. Has welfare improved? The same figures fit both gains and losses. In a synthetic transfer reform with votes and a substitute payment: more political acceptance can lower the value of a pilot, a more accurate public assessment can worsen outcomes, joint AI and human review need not beat the better one, and rewarding approval can lose the welfare optimum. Human judgment can help when field inquiry finds a cause the records miss. Version 1.0. Not yet peer reviewed.
   DOI: [10.5281/zenodo.25435012](https://doi.org/10.5281/zenodo.25435012)
 
+- **IX. [The Unobservable Foundations and Limits of Macroeconomic Policy: Joint Identification of Natural Interest Rates, Potential Output, Fiscal Capacity, and Optimal Stabilization](https://github.com/tatashbar/unobservable-foundations-and-limits-of-macroeconomic-policy)**
+  Two economies with the same exact record but opposite rate gaps, output gaps, debt limits and best policies; exact small responses that do not fix the best large policy; a minimax-regret lottery; noisy trials. Limits: constructed economies with chosen numbers, no estimates.
+  DOI: [10.5281/zenodo.25574584](https://doi.org/10.5281/zenodo.25574584)
+
 ## Macroeconomics and econometrics
 
 ### Series: Policy-Rule Counterfactuals after the Lucas Critique
