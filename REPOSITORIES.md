@@ -311,6 +311,10 @@
   When is the equilibrium of a production network with CES technologies and markups unique? If the total variation of the elasticities of substitution along the supply chain is below the elasticity of the most upstream block, it is unique for every factor supply, every markup and every such network. The condition is sharp: beyond it some network has three equilibria, even with individual markups close to one, because markups accumulate along long chains. Limits: theory with given markups; no calibration.
   DOI: [10.5281/zenodo.25306343](https://doi.org/10.5281/zenodo.25306343)
 
+- **[Necessary and Sufficient Conditions for Decentralized Market Convergence: An Infinite Characterization and Exact Counterexamples in CES Exchange Economies](https://github.com/tatashbar/decentralized-market-convergence-ces)**
+  Which step sizes make simultaneous price updates converge in every CES exchange economy of a class? An exact but infinite test, and economies with 16 goods whose prices cycle with period four although the clearing price is unique and locally attracting, proved in exact arithmetic. With two goods the local bound is exact. Limits: no terminating procedure; open for most elasticity ranges, for example at b=2.
+  DOI: [10.5281/zenodo.25549768](https://doi.org/10.5281/zenodo.25549768)
+
 ## Random assignment and combinatorial optimization
 
 - **[Strict Log-Convexity of Normalized Cumulants for Exponential Matchings: Selected Sizes, Long Rectangles, and the Square Assignment Cost](https://github.com/tatashbar/log-convex-cumulants-exponential-matchings)**
