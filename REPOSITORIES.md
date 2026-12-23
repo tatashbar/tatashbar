@@ -73,6 +73,10 @@
   How much supplier competition is needed before the replacement of old production, which needs the release of many incumbents, can finance itself. The exact limiting adoption frontier, and how a few release clauses in the original contracts restore adoption. Version 1.1 adds a financing section: why the replacement project cannot simply borrow, and how much pledgeable income removes the trap. The square-root financing scale itself is known.
   DOI: [10.5281/zenodo.24856107](https://doi.org/10.5281/zenodo.24856107)
 
+- **[Optimal Taxation with Multidimensional Private Information: Joint Taxation, the Onset of Pooling, and Equilibrium Prices](https://github.com/tatashbar/optimal-taxation-multidimensional-private-information)**
+  A certified optimal joint tax on two income sources; all types separate with up to three sources and a positive share pools from four on; a pooling threshold in inequality aversion; endogenous prices. Limits: one uniform benchmark economy; pooled share of unknown size.
+  DOI: [10.5281/zenodo.25552600](https://doi.org/10.5281/zenodo.25552600)
+
 ## Computing equilibria
 
 - **[A doubling construction that makes the Lemke–Howson algorithm exponential from every starting label on zero-sum games](https://github.com/tatashbar/lemke-howson-zero-sum-doubling)**
