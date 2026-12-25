@@ -307,6 +307,10 @@
   Two players with two actions each, who see each other's actions after a fixed delay of two or more stages, need not have a 10^-4-equilibrium; a second example, with three players, has lower-semicontinuous payoffs. Limits: whether two players suffice with lower-semicontinuous payoffs is not known; the exact smallest regret of the two-player game is not known.
   DOI: [10.5281/zenodo.25633624](https://doi.org/10.5281/zenodo.25633624)
 
+- **[Infinite Games with Stochastic Eventual Perfect Monitoring Need Not Have a Value for Bounded Borel Payoffs](https://github.com/tatashbar/nondeterminacy-stochastic-eventual-perfect-monitoring)**
+  A Negative Answer to a Question of Arieli and Levy, with Exact Values and Conditions That Restore Determinacy. Three games with private random signals, all actions disclosed after a bounded or finite delay and payoffs with three values, whose lower and upper values differ; the largest gap given is just above 0.09. The value exists when the players eventually learn all but finitely many signals. Limits: only the second construction is formalized in Coq; the largest possible gap is not known.
+  DOI: [10.5281/zenodo.25638592](https://doi.org/10.5281/zenodo.25638592)
+
 ## Voting and committee elections
 
 - **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
