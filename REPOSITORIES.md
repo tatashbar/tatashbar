@@ -303,6 +303,10 @@
   Two-player zero-sum games in which each player learns the whole play only in the limit have a value for every bounded Borel payoff; Shmaya (2011) proved the win-lose case. Two proofs, and results for several players. Limits: finite actions, perfect recall, deterministic monitoring; general equilibrium existence stays open.
   DOI: [10.5281/zenodo.25620804](https://doi.org/10.5281/zenodo.25620804)
 
+- **[Nonexistence of Approximate Nash Equilibria in Two-Player Infinite Games with Eventual Perfect Monitoring](https://github.com/tatashbar/nonexistence-equilibria-eventual-perfect-monitoring)**
+  Two players with two actions each, who see each other's actions after a fixed delay of two or more stages, need not have a 10^-4-equilibrium; a second example, with three players, has lower-semicontinuous payoffs. Limits: whether two players suffice with lower-semicontinuous payoffs is not known; the exact smallest regret of the two-player game is not known.
+  DOI: [10.5281/zenodo.25633624](https://doi.org/10.5281/zenodo.25633624)
+
 ## Voting and committee elections
 
 - **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
