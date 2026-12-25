@@ -299,6 +299,10 @@
   Horizon and memory of uniform approximate equilibria in three-player recursive games: with two live states polynomial in 1/(epsilon kappa); on a fixed game order epsilon^-3 with one bit against order epsilon^-4 for date-and-state play. Version 1.2 adds order epsilon^-2 for any number of live states without a closed set (payoff-independent constant, exponent best possible), a second game needing order epsilon^-3, order epsilon^-(Upsilon+1) under a weighted payoff condition, and certified intervals for the least regret. Revises version 1.3.
   DOI: [10.5281/zenodo.25183884](https://doi.org/10.5281/zenodo.25183884)
 
+- **[Infinite Games with Eventual Perfect Monitoring Have a Value for Every Bounded Borel Payoff](https://github.com/tatashbar/determinacy-eventual-perfect-monitoring)**
+  Two-player zero-sum games in which each player learns the whole play only in the limit have a value for every bounded Borel payoff; Shmaya (2011) proved the win-lose case. Two proofs, and results for several players. Limits: finite actions, perfect recall, deterministic monitoring; general equilibrium existence stays open.
+  DOI: [10.5281/zenodo.25620804](https://doi.org/10.5281/zenodo.25620804)
+
 ## Voting and committee elections
 
 - **[Core-Stable Committees That Are Priceable: The Laminar Case](https://github.com/tatashbar/core-stable-priceable-committees-laminar)**
