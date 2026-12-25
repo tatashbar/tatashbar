@@ -300,7 +300,7 @@
   DOI: [10.5281/zenodo.25183884](https://doi.org/10.5281/zenodo.25183884)
 
 - **[Infinite Games with Eventual Perfect Monitoring Have a Value for Every Bounded Borel Payoff](https://github.com/tatashbar/determinacy-eventual-perfect-monitoring)**
-  Two-player zero-sum games in which each player learns the whole play only in the limit have a value for every bounded Borel payoff; Shmaya (2011) proved the win-lose case. Two proofs, and results for several players. Limits: finite actions, perfect recall, deterministic monitoring; general equilibrium existence stays open.
+  Two-player zero-sum games in which each player learns the whole play only in the limit have a value for every bounded Borel payoff; Shmaya (2011) proved the win-lose case. Two proofs, and results for several players. Limits: finite actions, perfect recall, deterministic monitoring; approximate equilibria need not exist when the game is not zero-sum (separate paper).
   DOI: [10.5281/zenodo.25620804](https://doi.org/10.5281/zenodo.25620804)
 
 - **[Nonexistence of Approximate Nash Equilibria in Two-Player Infinite Games with Eventual Perfect Monitoring](https://github.com/tatashbar/nonexistence-equilibria-eventual-perfect-monitoring)**
