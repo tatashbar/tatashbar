@@ -438,7 +438,7 @@
   DOI: [10.5281/zenodo.25305683](https://doi.org/10.5281/zenodo.25305683)
 
 - **[Multiple Stationary Equilibria with Positive Interest Rates in the Aiyagari Model](https://github.com/tatashbar/aiyagari-positive-return-multiplicity)**
-  Can the Aiyagari model with production have several stationary equilibria that all have a positive net interest rate? It has been conjectured that multiplicity requires negative net returns. With three or more wage states it does not: there are economies with at least 2n-3 positive-return equilibria and none at a nonpositive rate. Two examples are certified by interval arithmetic. Limits: the examples need extreme parameters (risk aversion 200 and more); the two-state case stays open.
+  Can the Aiyagari model with production have several stationary equilibria that all have a positive net interest rate? It has been conjectured that multiplicity requires negative net returns. With three or more wage states it does not: there are economies with at least 2n-3 positive-return equilibria and none at a nonpositive rate. Two examples are certified by interval arithmetic. Limits: the examples need extreme parameters (risk aversion 200 and more) and at least three wage states; for two income states, Liu and Tian give a counterexample.
   DOI: [10.5281/zenodo.25306843](https://doi.org/10.5281/zenodo.25306843)
 
 - **[When is the heterogeneous-agent Taylor principle exact? A frequency-domain condition and a counterexample](https://github.com/tatashbar/hank-taylor-principle-exactness)**
