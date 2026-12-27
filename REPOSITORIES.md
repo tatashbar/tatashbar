@@ -458,7 +458,7 @@
   DOI: [10.5281/zenodo.25672814](https://doi.org/10.5281/zenodo.25672814)
 
 - **[Uniqueness of Transition Paths in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-transition-paths)**
-  Does a policy reform lead to exactly one transition path? In a two-state annual Aiyagari economy with log utility, exactly one perfect-foresight path follows a permanent productivity change between -15.3% and +11.9%, the repeal of a 10% or 20% capital income tax, or the introduction of a 10% tax; for changes between -1.8% and +2.1% it converges; the proofs are computer-assisted. Limits: at risk aversion two and three only very small changes are covered; an extreme five-state economy has at least two paths. No. 4 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
+  Does a policy reform lead to exactly one transition path? In a two-state annual Aiyagari economy with log utility, exactly one perfect-foresight path follows a permanent productivity change between -15.3% and +11.9%, the repeal of a 10% or 20% capital income tax, or the introduction of a 10% tax; for changes between -1.8% and +2.1% it converges. At risk aversion two there is exactly one path, and it converges, for productivity changes of up to 10%; at risk aversion three, of up to 1%. The proofs are computer-assisted. Limit: an extreme five-state economy has at least two paths. No. 4 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
   DOI: [10.5281/zenodo.25695582](https://doi.org/10.5281/zenodo.25695582)
 
 - **[When is the heterogeneous-agent Taylor principle exact? A frequency-domain condition and a counterexample](https://github.com/tatashbar/hank-taylor-principle-exactness)**
