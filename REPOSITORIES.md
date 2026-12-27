@@ -442,7 +442,7 @@
   DOI: [10.5281/zenodo.25306843](https://doi.org/10.5281/zenodo.25306843)
 
 - **[A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence)**
-  Can capital fluctuate forever when the economy has a unique steady state and faces no aggregate shocks? Yes: there is an Aiyagari economy with exactly one stationary equilibrium in which capital and the joint distribution of wealth and labor productivity can also repeat every two dates, and both properties persist in nearby economies; the proof is computer-assisted. Limits: the examples use extreme parameters (99% depreciation, steep discounting, negative net returns); they establish possibility and are not calibrations. No. 1 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
+  Can capital fluctuate forever when the economy has a unique steady state and faces no aggregate shocks? Yes: there is an Aiyagari economy with exactly one stationary equilibrium in which capital and the joint distribution of wealth and labor productivity can also repeat every two dates, and both properties persist in nearby economies; the proof is computer-assisted. Limits: the examples use extreme parameters and negative net returns; they establish possibility and are not calibrations. No. 1 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
   DOI: [10.5281/zenodo.25672721](https://doi.org/10.5281/zenodo.25672721)
 
 - **[A Unique Steady State Does Not Determine the Future in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity)**
@@ -450,7 +450,7 @@
   DOI: [10.5281/zenodo.25672812](https://doi.org/10.5281/zenodo.25672812)
 
 - **[Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence)**
-  Does a unique steady state determine the transition to it? Global convergence to a common stationary equilibrium implies stationary uniqueness, and every other implication between two of the three properties in the title fails; an exact criterion for stationary uniqueness, tests for the two dynamic properties and a sufficient condition for all three are given. Limits: the examples of several paths use extreme parameters and are not calibrations, one separating example has no income risk and another starts from a labor distribution that is not stationary, the dynamic tests are not a finite procedure, and the sufficient condition covers only log utility and full depreciation. No. 3 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
+  Does a unique steady state determine the transition to it? Global convergence to a common stationary equilibrium implies stationary uniqueness, and every other implication between two of the three properties in the title fails; a criterion for stationary uniqueness and a sufficient condition for all three are given. Limits: the examples use extreme parameters and are not calibrations, one of them has no income risk, and the sufficient condition covers only log utility with full depreciation. No. 3 of the series "Uniqueness and Dynamics in the Aiyagari Model", ongoing work.
   DOI: [10.5281/zenodo.25672814](https://doi.org/10.5281/zenodo.25672814)
 
 - **[When is the heterogeneous-agent Taylor principle exact? A frequency-domain condition and a counterexample](https://github.com/tatashbar/hank-taylor-principle-exactness)**
