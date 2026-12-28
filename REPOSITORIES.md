@@ -56,7 +56,7 @@
   DOI: [10.5281/zenodo.24639718](https://doi.org/10.5281/zenodo.24639718)
 
 - **[Complete EFX for Four Additive Agents and Eleven Goods under Partial Restrictions on Valuations](https://github.com/tatashbar/efx-four-agents-eleven-goods-one-bounded-ratio)**
-  Four agents with additive values divide at most eleven indivisible goods. An EFX allocation of all goods exists if one of them, whichever it is, values no good at more than twice another, or if two of them each value no good at more than twice their least valuable good plus their second least valuable one; the other agents are unrestricted. Further results restrict any counterexample, one of them with computer assistance, and complete partial allocations for three agents and nine goods. The four-agent results use structural results of a recent preprint by Li.
+  Four agents with additive values divide at most eleven indivisible goods. An EFX allocation of all goods exists if for one of them, whichever it is, any two goods are together worth at least as much as any single good; or if two of them each value no good at more than twice their least valuable good plus their second least valuable one; or if three of them each value no good at more than their three least valuable goods together. The other agents are unrestricted. Further results restrict any counterexample, one with computer assistance. The existence results use structural results of a recent preprint by Li.
   DOI: [10.5281/zenodo.25699327](https://doi.org/10.5281/zenodo.25699327)
 
 - **[Competitive equilibrium with unequal budgets for two agents with additive values: proved cases, counterexamples and an overlap conjecture](https://github.com/tatashbar/competitive-equilibrium-two-agents-unequal-budgets)**
