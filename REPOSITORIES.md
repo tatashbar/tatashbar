@@ -37,6 +37,10 @@
   How many stable pairs does a marriage market need to keep the maximum exponential growth rate of its stable matchings? A budget of B_n stable pairs suffices exactly when B_n/n tends to infinity. Every fixed cap on stable partners, even on one side only, lowers the growth rate, and each step up in the cap raises it. Limits: the unrestricted growth rate itself is not determined, and exact rates are known for caps one to four only. Companion to The Cost of a Missing Stable Pair.
   DOI: [10.5281/zenodo.25332119](https://doi.org/10.5281/zenodo.25332119)
 
+- **[Rotation Lengths in Random Stable Marriage: A Half-Normal Limit Law](https://github.com/tatashbar/rotation-lengths-random-stable-marriage)**
+  A rotation is one step between neighbouring stable matchings; its length is the number of couples it changes. In a random market with n men and n women, how long is a typical rotation? The text proves that the lengths, divided by the square root of n, follow a half-normal law, the curve drawn through the 1997 simulations of Oméro, Dzierzawa, Marsili and Zhang. It gives the count of rotations at each length, their number (about √(πn) log n) and the mean length √(n/π). Earlier bounds of Pittel (1992) and Cowgill (2026) gave the Gaussian factor and the order of the number.
+  DOI: [10.5281/zenodo.25728921](https://doi.org/10.5281/zenodo.25728921)
+
 ## Auctions and fair division
 
 - **[A General Theory of Optimal Multi-Item Auctions: Virtual Values and Dominant Strategies for Any Number of Additive or Unit-Demand Bidders with General Value Densities](https://github.com/tatashbar/general-theory-optimal-multi-item-auctions)**
