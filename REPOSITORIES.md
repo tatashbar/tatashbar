@@ -55,8 +55,8 @@
   An allocation is EFX if no agent envies another's bundle once any single good is removed from it; whether one always exists is open for four or more agents. When the goods are of at most three types, one exists for four agents with up to 15 goods, five agents with up to 12 and six agents with up to 10: exact certificates, checked by two programs that share no code.
   DOI: [10.5281/zenodo.24639718](https://doi.org/10.5281/zenodo.24639718)
 
-- **[Complete EFX for Four Additive Agents and Eleven Goods with One Bounded-Ratio Valuation](https://github.com/tatashbar/efx-four-agents-eleven-goods-one-bounded-ratio)**
-  Four agents with additive values divide at most eleven indivisible goods. If one of them, whichever it is, values no good at more than twice another, an EFX allocation of all goods exists, with no condition on the other three. A second result, for three agents and at most nine goods, completes any partial EFX allocation while two agents chosen in advance keep at least their utility. The four-agent result uses structural results of a recent preprint by Li.
+- **[Complete EFX for Four Additive Agents and Eleven Goods under Partial Restrictions on Valuations](https://github.com/tatashbar/efx-four-agents-eleven-goods-one-bounded-ratio)**
+  Four agents with additive values divide at most eleven indivisible goods. An EFX allocation of all goods exists if one of them, whichever it is, values no good at more than twice another, or if two of them each value no good at more than twice their least valuable good plus their second least valuable one; the other agents are unrestricted. Further results restrict any counterexample, one of them with computer assistance, and complete partial allocations for three agents and nine goods. The four-agent results use structural results of a recent preprint by Li.
   DOI: [10.5281/zenodo.25699327](https://doi.org/10.5281/zenodo.25699327)
 
 - **[Competitive equilibrium with unequal budgets for two agents with additive values: proved cases, counterexamples and an overlap conjecture](https://github.com/tatashbar/competitive-equilibrium-two-agents-unequal-budgets)**
