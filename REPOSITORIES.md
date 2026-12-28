@@ -59,6 +59,10 @@
   Four agents with additive values divide at most eleven indivisible goods. An EFX allocation of all goods exists if for one of them, whichever it is, any two goods are together worth at least as much as any single good; or if two of them each value no good at more than twice their least valuable good plus their second least valuable one; or if three of them each value no good at more than their three least valuable goods together. The other agents are unrestricted. Further results restrict any counterexample, one with computer assistance. The existence results use structural results of a recent preprint by Li.
   DOI: [10.5281/zenodo.25699327](https://doi.org/10.5281/zenodo.25699327)
 
+- **[Structural Barriers and Bounded-Locality Guarantees for Half-Maximin Share](https://github.com/tatashbar/half-maximin-share-structural-barriers)**
+  Can indivisible goods always be divided so that every agent receives half of her maximin share when valuations are subadditive? This is known for at most four agents and, by a formal proof of the AFTD project, for five; beyond that it is open. The text shows what a failure would have to look like, proves that none exists when all but two agents have simple local rules, and, given the five-agent theorem, settles six to eight agents with bounded local rules by exact computation. The general question stays open.
+  DOI: [10.5281/zenodo.25707725](https://doi.org/10.5281/zenodo.25707725)
+
 - **[Competitive equilibrium with unequal budgets for two agents with additive values: proved cases, counterexamples and an overlap conjecture](https://github.com/tatashbar/competitive-equilibrium-two-agents-unequal-budgets)**
   Two agents divide indivisible goods with unequal budgets. The existence question is reduced to an overlap conjecture on neighbouring Pareto optimal splits, which is proved in several cases. With at most five goods an equilibrium exists at every budget ratio other than one (computer-assisted, exact certificates). Six natural shortcuts are shown to fail.
   DOI: [10.5281/zenodo.24884592](https://doi.org/10.5281/zenodo.24884592)
