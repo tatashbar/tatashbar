@@ -573,6 +573,11 @@
   When a central bank holds the real rate above neutral against a treasury that runs deficits, does a tighter mandate lower expected inflation? The standoff is a war of attrition with a committed type on each side and the fiscal limit as a deadline. In the benchmark without flow costs or discounting, tightening raises expected inflation when the binding constraint is reputational and lowers it when the treasury's option to wait for the fiscal limit binds, so expected inflation can be U-shaped in the mandate. The extensions hold on explicit ranges, and one proof is computer-assisted.
   DOI: [10.5281/zenodo.25007061](https://doi.org/10.5281/zenodo.25007061)
 
+## Finance and risk sharing
+
+- **[Finance and risk sharing in Lean 4](https://github.com/tatashbar/finance-and-risk-sharing-in-lean)**
+  A personal project: 200 small models of lending, investment and financial stability, each stated and proved in Lean 4. When can a lender accept repayment at face value while another investment pays a positive return? Each result holds within its own stated model.
+
 ## Current interests
 
 Stable matching with two and three sides, multi-item auctions, fair division of indivisible goods, heterogeneous-agent macroeconomics, and the identification of policy counterfactuals.
