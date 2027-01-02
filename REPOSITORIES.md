@@ -59,7 +59,7 @@
   An allocation is EFX if no agent envies another's bundle once any single good is removed from it; whether one always exists is open for four or more agents. When the goods are of at most three types, one exists for four agents with up to 15 goods, five agents with up to 12 and six agents with up to 10: exact certificates, checked by two programs that share no code.
   DOI: [10.5281/zenodo.24639718](https://doi.org/10.5281/zenodo.24639718)
 
-- **[Envy-Freeness up to Any Good with Pareto Efficiency: Sharp Thresholds, Capped Demand, and Complexity](https://github.com/tatashbar/efx-four-agents-eleven-goods-one-bounded-ratio)**
+- **[Envy-Freeness up to Any Good (EFX) for Indivisible Goods and Chores: Existence, Maximin Shares, Pareto Efficiency, and Complexity](https://github.com/tatashbar/efx-four-agents-eleven-goods-one-bounded-ratio)**
   An allocation is EFX if no agent envies another's bundle once any single good is removed from it. When there are at most two goods more than agents and every good adds value, some allocation of all goods is both EFX and Pareto optimal; with three or more extra goods this can fail. For agents who count only their two best goods, share a favorite good and each sort the other goods into two classes, an allocation that is EFX and gives groupwise maximin shares exists for any number of agents and goods. Further parts treat four and five agents, chores, incentives, and hardness; some results are conditional on a recent preprint. Version 1.9.
   DOI: [10.5281/zenodo.25699327](https://doi.org/10.5281/zenodo.25699327)
 
